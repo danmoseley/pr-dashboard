@@ -1,29 +1,29 @@
 {
   "dotnet/runtime": {
     "AaronRobinsonMSFT": {
-      "merge_count": 13,
+      "merge_count": 14,
       "top_paths": [
         "src/coreclr/vm",
         "src/coreclr/debug",
         "src/coreclr/inc",
         "src/coreclr/utilcode",
-        "src/coreclr/tools",
         "src/coreclr/binder",
+        "src/coreclr/tools",
+        "src/libraries/System.Runtime.InteropServices",
         "src/coreclr/dlls",
         "src/coreclr/md",
-        "src/installer/tests",
-        "src/libraries/System.Runtime.InteropServices"
+        "src/installer/tests"
       ],
       "top_area_labels": [
         "area-VM-coreclr",
+        "area-System.Runtime.InteropServices",
         "area-Host",
-        "area-Infrastructure",
         "area-Interop-coreclr",
         "area-NativeAOT-coreclr"
       ]
     },
     "adamperlin": {
-      "merge_count": 3,
+      "merge_count": 4,
       "top_paths": [
         "src/coreclr/jit",
         "src/tests/JIT"
@@ -33,13 +33,13 @@
       ]
     },
     "adamsitnik": {
-      "merge_count": 13,
+      "merge_count": 15,
       "top_paths": [
         "src/libraries/System.Diagnostics.Process",
         "src/libraries/System.Private.CoreLib",
+        "src/libraries/Common",
         "src/libraries/System.Runtime",
         "src/libraries/System.IO.Pipes",
-        "src/libraries/Common",
         "src/libraries/System.IO.Ports",
         "src/libraries/System.Runtime.Serialization.Formatters",
         "docs/coding-guidelines/interop-guidelines.md",
@@ -53,24 +53,18 @@
       ]
     },
     "agocke": {
-      "merge_count": 5,
+      "merge_count": 2,
       "top_paths": [
-        "src/coreclr/tools",
-        "src/libraries/System.Console",
         ".github/skills/update-os-coverage",
-        "docs/design/specs",
-        "eng/pipelines/common"
+        "docs/design/specs"
       ],
       "top_area_labels": [
-        "area-Infrastructure",
-        "area-NativeAOT-coreclr",
         "area-skills",
-        "area-System.Console",
         "area-VM-coreclr"
       ]
     },
     "akoeplinger": {
-      "merge_count": 76,
+      "merge_count": 78,
       "top_paths": [
         "src/mono/nuget",
         "src/mono/wasm",
@@ -79,20 +73,20 @@
         "src/mono/browser",
         "src/libraries/System.Private.CoreLib",
         "eng/pipelines/common",
-        "src/mono/sample",
         "src/installer/pkg",
+        "src/mono/sample",
         "docs/design/mono"
       ],
       "top_area_labels": [
         "area-Infrastructure",
         "area-Build-mono",
         "area-Infrastructure-mono",
-        "area-codeflow",
-        "area-Infrastructure-coreclr"
+        "area-Infrastructure-libraries",
+        "area-codeflow"
       ]
     },
     "alinpahontu2912": {
-      "merge_count": 4,
+      "merge_count": 5,
       "top_paths": [
         "src/libraries/System.IO.Compression",
         "src/libraries/System.Formats.Tar",
@@ -104,24 +98,23 @@
       ]
     },
     "AndyAyersMS": {
-      "merge_count": 75,
+      "merge_count": 72,
       "top_paths": [
         "src/coreclr/jit",
         "src/tests/JIT",
         "src/coreclr/tools",
         "src/coreclr/vm",
         "src/tests/Regressions",
-        "eng/pipelines/common",
-        "eng/pipelines/coreclr",
         "src/coreclr/inc",
         "src/coreclr/interpreter",
-        "src/tests/Common"
+        "src/tests/Interop",
+        "src/tests/nativeaot"
       ],
       "top_area_labels": [
         "area-CodeGen-coreclr",
         "area-ReadyToRun",
-        "area-VM-coreclr",
-        "area-Infrastructure"
+        "area-Infrastructure",
+        "area-VM-coreclr"
       ]
     },
     "artl93": {
@@ -135,21 +128,23 @@
       "top_area_labels": []
     },
     "bartonjs": {
-      "merge_count": 7,
+      "merge_count": 8,
       "top_paths": [
         "src/libraries/System.Security.Cryptography",
         "src/libraries/System.Security.Cryptography.Pkcs",
         "src/libraries/System.Formats.Cbor",
         "src/libraries/Common",
+        "src/libraries/System.Net.Security",
         "src/native/libs"
       ],
       "top_area_labels": [
         "area-System.Security",
-        "area-System.Formats.Cbor"
+        "area-System.Formats.Cbor",
+        "area-System.Net.Security"
       ]
     },
     "BrzVlad": {
-      "merge_count": 10,
+      "merge_count": 11,
       "top_paths": [
         "src/coreclr/vm",
         "src/coreclr/interpreter",
@@ -157,19 +152,25 @@
         "src/libraries/System.Runtime.InteropServices",
         "src/tests/baseservices",
         "src/tests/Loader",
-        "src/tests/Interop"
+        "src/tests/Interop",
+        "src/tests/Regressions"
       ],
       "top_area_labels": [
         "area-CodeGen-Interpreter-coreclr",
         "area-System.Runtime.InteropServices",
         "area-Codegen-Interpreter-mono",
+        "area-Infrastructure-coreclr",
         "area-TypeSystem-coreclr"
       ]
     },
     "cincuranet": {
-      "merge_count": 0,
-      "top_paths": [],
-      "top_area_labels": []
+      "merge_count": 1,
+      "top_paths": [
+        "src/libraries/System.Data.Common"
+      ],
+      "top_area_labels": [
+        "area-System.Data"
+      ]
     },
     "danmoseley": {
       "merge_count": 0,
@@ -177,25 +178,25 @@
       "top_area_labels": []
     },
     "davidwrighton": {
-      "merge_count": 19,
+      "merge_count": 16,
       "top_paths": [
         "src/coreclr/tools",
         "src/coreclr/md",
         "src/native/managed",
         "src/coreclr/vm",
-        "src/coreclr/inc",
         "src/coreclr/interpreter",
         "src/native/eventpipe",
+        "src/coreclr/inc",
         "src/tests/Loader",
         "src/tests/native",
-        "src/tests/Regressions"
+        "src/coreclr/jit"
       ],
       "top_area_labels": [
         "area-ReadyToRun",
         "area-VM-coreclr",
         "area-CodeGen-Interpreter-coreclr",
         "area-CodeGen-coreclr",
-        "area-Diagnostics-cdac"
+        "area-Diagnostics-coreclr"
       ]
     },
     "dhartglassMSFT": {
@@ -219,40 +220,40 @@
       "top_area_labels": []
     },
     "EgorBo": {
-      "merge_count": 29,
+      "merge_count": 42,
       "top_paths": [
+        "src/libraries/Common",
+        "src/libraries/System.Text.Json",
+        "src/libraries/System.Reflection.Metadata",
         "src/coreclr/jit",
         "src/libraries/System.Private.CoreLib",
-        "src/tests/JIT",
-        "src/libraries/Common",
-        "src/libraries/System.Diagnostics.StackTrace",
-        "src/coreclr/tools",
-        "src/libraries/System.Diagnostics.Process",
-        "src/libraries/System.Drawing.Primitives",
-        "src/coreclr/vm",
-        "src/libraries/Microsoft.Bcl.Cryptography"
+        "src/libraries/System.Collections.Immutable",
+        "src/tools/illink",
+        "src/libraries/System.Text.Encodings.Web",
+        "src/libraries/System.Text.Encoding.CodePages",
+        "src/libraries/System.Text.RegularExpressions"
       ],
       "top_area_labels": [
         "area-CodeGen-coreclr",
+        "area-System.Runtime.InteropServices",
+        "area-System.Text.Json",
         "area-Infrastructure",
-        "area-Infrastructure-libraries",
-        "area-ReadyToRun",
-        "area-System.Buffers"
+        "area-Infrastructure-libraries"
       ]
     },
     "eiriktsarpalis": {
-      "merge_count": 24,
+      "merge_count": 25,
       "top_paths": [
-        "src/libraries/System.Text.Json",
+        "src/libraries/System.Net.Security",
+        "src/libraries/Common",
         "eng/Version.Details.props",
         "eng/Version.Details.xml",
-        "src/native/external",
+        "src/libraries/System.Text.Json",
         ".config/dotnet-tools.json",
-        "src/libraries/System.Net.HttpListener",
-        "global.json",
-        "NuGet.config",
+        "src/native/external",
         "src/libraries/System.Net.Sockets",
-        "eng/Versions.props"
+        "eng/common/core-templates",
+        "global.json"
       ],
       "top_area_labels": [
         "area-codeflow",
@@ -280,14 +281,12 @@
       "top_area_labels": []
     },
     "hoyosjs": {
-      "merge_count": 2,
+      "merge_count": 1,
       "top_paths": [
         "eng/pipelines/performance",
-        "eng/pipelines/runtime-diagnostics.yml",
-        "src/coreclr/debug"
+        "eng/pipelines/runtime-diagnostics.yml"
       ],
       "top_area_labels": [
-        "area-Diagnostics-coreclr",
         "area-Infrastructure"
       ]
     },
@@ -310,25 +309,22 @@
       ]
     },
     "jakobbotsch": {
-      "merge_count": 27,
+      "merge_count": 29,
       "top_paths": [
         "src/coreclr/jit",
         "src/coreclr/vm",
-        "src/tests/async",
         "src/coreclr/tools",
-        "src/coreclr/inc",
+        "src/tests/async",
         "src/tests/JIT",
+        "src/coreclr/inc",
         "src/coreclr/interpreter",
-        "src/libraries/System.Reflection.Emit",
-        "docs/design/specs",
         "src/libraries/Common"
       ],
       "top_area_labels": [
         "area-CodeGen-coreclr",
         "area-ReadyToRun",
-        "area-CodeGen-Interpreter-coreclr",
         "area-Infrastructure",
-        "area-System.Reflection"
+        "area-VM-coreclr"
       ]
     },
     "janvorli": {
@@ -351,56 +347,56 @@
     "jeffhandley": {
       "merge_count": 2,
       "top_paths": [
-        ".github/workflows/validate-pat-pool.yml",
-        "src/installer/pkg",
-        "THIRD-PARTY-NOTICES.TXT"
+        ".github/workflows/holistic-review-orchestrator.yml",
+        ".github/workflows/holistic-review.lock.yml",
+        ".github/workflows/holistic-review.md",
+        ".github/workflows/validate-pat-pool.yml"
       ],
       "top_area_labels": [
-        "area-Infrastructure",
-        "area-Setup"
-      ]
-    },
-    "jkoritzinsky": {
-      "merge_count": 41,
-      "top_paths": [
-        "src/tools/ilasm",
-        "src/tools/ildasm",
-        "src/coreclr/vm",
-        "src/coreclr/md",
-        "src/coreclr/ilasm",
-        "src/coreclr/debug",
-        "src/libraries/Common",
-        "src/libraries/System.Runtime.InteropServices",
-        "src/coreclr/dlls",
-        "src/coreclr/inc"
-      ],
-      "top_area_labels": [
-        "area-ILTools-coreclr",
-        "area-Diagnostics-coreclr",
-        "area-System.Threading",
-        "area-VM-coreclr",
         "area-Infrastructure"
       ]
     },
+    "jkoritzinsky": {
+      "merge_count": 30,
+      "top_paths": [
+        "src/tools/ildasm",
+        "src/coreclr/md",
+        "src/coreclr/ilasm",
+        "src/coreclr/tools",
+        "src/tools/ilasm",
+        "src/coreclr/vm",
+        "src/coreclr/dlls",
+        "src/coreclr/inc",
+        "src/libraries/System.Private.CoreLib",
+        "src/tests/Common"
+      ],
+      "top_area_labels": [
+        "area-ILTools-coreclr",
+        "area-Infrastructure",
+        "area-System.Threading",
+        "area-VM-coreclr",
+        "area-ReadyToRun"
+      ]
+    },
     "jkotas": {
-      "merge_count": 139,
+      "merge_count": 135,
       "top_paths": [
         "src/coreclr/pal",
         "src/coreclr/nativeaot",
         "src/coreclr/vm",
         "src/coreclr/tools",
-        "src/coreclr/debug",
         "src/coreclr/jit",
+        "src/coreclr/debug",
         "src/native/minipal",
-        "src/libraries/System.Private.CoreLib",
-        "src/coreclr/runtime",
-        "src/coreclr/inc"
+        "src/coreclr/gc",
+        "src/native/libs",
+        "src/coreclr/runtime"
       ],
       "top_area_labels": [
         "area-NativeAOT-coreclr",
         "area-PAL-coreclr",
         "area-VM-coreclr",
-        "area-System.Reflection",
+        "area-CodeGen-coreclr",
         "area-ReadyToRun"
       ]
     },
@@ -418,13 +414,13 @@
       ]
     },
     "jtschuster": {
-      "merge_count": 3,
+      "merge_count": 4,
       "top_paths": [
         "src/coreclr/tools",
+        "src/tests/readytorun",
         "src/coreclr/vm",
         "src/coreclr/interpreter",
         "docs/design/features",
-        "src/tests/readytorun",
         "docs/design/coreclr",
         "src/coreclr/clrdefinitions.cmake",
         "src/coreclr/clrfeatures.cmake",
@@ -473,7 +469,7 @@
       ]
     },
     "krwq": {
-      "merge_count": 20,
+      "merge_count": 18,
       "top_paths": [
         "src/libraries/Common",
         "src/libraries/System.Collections",
@@ -484,32 +480,24 @@
         "src/libraries/System.Runtime",
         "src/libraries/System.IO.Ports",
         "src/libraries/System.Private.CoreLib",
-        "src/installer/pkg"
+        "src/libraries/System.Collections.Concurrent"
       ],
       "top_area_labels": [
         "area-System.Collections",
-        "area-Setup",
         "area-System.Diagnostics.Process",
         "area-System.IO",
-        "area-System.Text.Json"
+        "area-System.Text.Json",
+        "area-Infrastructure"
       ]
     },
     "lateralusX": {
-      "merge_count": 5,
+      "merge_count": 3,
       "top_paths": [
-        "src/tests/native",
-        "src/native/containers",
-        "src/tests/tracing",
-        "src/native/eventpipe",
-        "src/tests/profiler",
-        "src/coreclr/vm",
         "src/libraries/System.Runtime",
-        "src/coreclr/debug",
         "src/libraries/System.Private.CoreLib",
-        "src/tests/minipal"
+        "src/tests/native"
       ],
       "top_area_labels": [
-        "area-Tracing-coreclr",
         "area-Diagnostics-coreclr",
         "area-Infrastructure",
         "area-System.Threading"
@@ -521,25 +509,25 @@
       "top_area_labels": []
     },
     "lewing": {
-      "merge_count": 110,
+      "merge_count": 134,
       "top_paths": [
-        "src/coreclr/jit",
         "src/coreclr/tools",
+        "src/coreclr/jit",
         "src/mono/wasm",
         "src/libraries/Common",
-        "src/coreclr/inc",
         "src/coreclr/vm",
+        "src/libraries/System.Runtime.InteropServices.JavaScript",
         "src/libraries/System.Net.Http",
-        "src/native/managed",
-        "src/libraries/System.Diagnostics.Process",
-        "src/libraries/System.Net.Quic"
+        "src/coreclr/inc",
+        "eng/common/core-templates",
+        "src/libraries/System.Diagnostics.Process"
       ],
       "top_area_labels": [
         "area-Infrastructure",
+        "area-System.Net.Http",
         "area-Build-mono",
-        "area-CodeGen-coreclr",
         "area-ReadyToRun",
-        "area-System.Net.Http"
+        "area-System.IO"
       ]
     },
     "liveans": {
@@ -558,7 +546,7 @@
       "top_area_labels": []
     },
     "ManickaP": {
-      "merge_count": 8,
+      "merge_count": 6,
       "top_paths": [
         "src/libraries/Common",
         "src/libraries/System.Net.Http",
@@ -576,49 +564,41 @@
       "merge_count": 9,
       "top_paths": [
         "src/mono/wasm",
-        "src/mono/browser",
-        "src/native/libs",
         "eng/testing/BrowserVersions.props",
+        "docs/workflow/wasm-review.md",
+        "src/wasm/testassets",
         ".github/instructions/wasm.instructions.md",
         "docs/workflow/wasm-documentation.md",
-        "docs/workflow/wasm-review.md",
-        "eng/native.wasm.targets",
-        "src/libraries/sendtohelix-browser.targets",
-        "src/libraries/sendtohelix-wasm.targets"
+        "src/mono/nuget",
+        "src/wasm/Wasm.Build.Tests"
       ],
       "top_area_labels": [
-        "area-Build-mono",
         "area-Infrastructure-mono",
-        "area-Infrastructure",
-        "area-System.Runtime.InteropServices.JavaScript"
+        "area-Build-mono",
+        "area-Infrastructure"
       ]
     },
     "matouskozak": {
-      "merge_count": 3,
+      "merge_count": 1,
       "top_paths": [
-        "src/libraries/System.Runtime",
+        ".github/labeler-readme.md",
         ".github/workflows/labeler-predict-issues.yml",
         ".github/workflows/labeler-predict-pulls.yml",
-        ".github/workflows/labeler-train.yml",
-        ".github/labeler-readme.md",
-        ".github/workflows/labeler-cache-retention.yml",
-        ".github/workflows/labeler-promote.yml"
+        ".github/workflows/labeler-train.yml"
       ],
       "top_area_labels": [
-        "area-Infrastructure",
-        "area-skills",
-        "area-System.Globalization"
+        "area-skills"
       ]
     },
     "max-charlamb": {
-      "merge_count": 14,
+      "merge_count": 13,
       "top_paths": [
         "src/native/managed",
         "src/coreclr/debug",
-        "docs/design/datacontracts",
-        "src/tools/StressLogAnalyzer",
-        "src/libraries/System.Diagnostics.DiagnosticSource",
         "src/coreclr/vm",
+        "src/tools/StressLogAnalyzer",
+        "docs/design/datacontracts",
+        "src/libraries/System.Diagnostics.DiagnosticSource",
         "eng/pipelines/common",
         "eng/Subsets.props",
         "eng/Version.Details.props",
@@ -628,8 +608,8 @@
         "area-Diagnostics-cdac",
         "area-Diagnostics-coreclr",
         "area-GC-coreclr",
-        "area-System.Diagnostics.Metric",
-        "area-System.Runtime.InteropServices"
+        "area-ReadyToRun",
+        "area-System.Diagnostics.Metric"
       ]
     },
     "mdh1418": {
@@ -643,40 +623,35 @@
         "src/tests/Interop",
         "src/coreclr/tools",
         "src/coreclr/nativeaot",
+        "src/tests/JIT",
         "src/tests/nativeaot",
         "src/tests/Common",
+        "src/tests/tracing",
+        "src/native/libs",
         "src/libraries/System.Private.CoreLib",
-        "src/tests/Loader",
-        "src/coreclr/gc",
-        "src/coreclr/System.Private.CoreLib",
-        "src/tools/illink"
+        "src/tests/GC"
       ],
       "top_area_labels": [
         "area-NativeAOT-coreclr",
         "area-Build-mono",
-        "area-GC-coreclr",
-        "area-Interop-coreclr",
-        "area-CodeGen-coreclr"
+        "area-CodeGen-coreclr",
+        "area-Infrastructure",
+        "area-Interop-coreclr"
       ]
     },
     "MihaZupan": {
-      "merge_count": 9,
+      "merge_count": 6,
       "top_paths": [
-        "src/libraries/System.Net.Http",
-        "src/coreclr/tools",
         "src/libraries/Fuzzing",
-        "src/libraries/Microsoft.CSharp",
-        "src/libraries/System.Private.DataContractSerialization",
-        "src/libraries/System.ComponentModel.Composition",
-        "src/libraries/System.DirectoryServices",
-        "src/libraries/System.Private.CoreLib",
-        "src/libraries/System.Speech",
-        "src/libraries/System.Data.Common"
+        "src/libraries/System.Net.Mail",
+        "src/libraries/System.Net.Http",
+        "eng/pipelines/libraries",
+        "src/libraries/System.Private.CoreLib"
       ],
       "top_area_labels": [
+        "area-System.Net",
         "area-System.Net.Http",
         "area-Meta",
-        "area-System.Net",
         "area-System.Text.Encoding"
       ]
     },
@@ -691,13 +666,9 @@
       ]
     },
     "mrek-msft": {
-      "merge_count": 1,
-      "top_paths": [
-        "src/libraries/Microsoft.Extensions.Hosting.WindowsServices"
-      ],
-      "top_area_labels": [
-        "area-Extensions-Hosting"
-      ]
+      "merge_count": 0,
+      "top_paths": [],
+      "top_area_labels": []
     },
     "mthalman": {
       "merge_count": 0,
@@ -715,24 +686,24 @@
       "top_area_labels": []
     },
     "pavelsavara": {
-      "merge_count": 37,
+      "merge_count": 49,
       "top_paths": [
         "src/libraries/System.Runtime.InteropServices.JavaScript",
         "src/native/libs",
         "src/coreclr/tools",
-        "src/mono/wasm",
-        "src/mono/mono",
         "src/coreclr/jit",
+        "src/wasm/Wasm.Build.Tests",
         "src/coreclr/vm",
-        "src/coreclr/hosts",
-        "src/mono/nuget",
-        "src/tests/baseservices"
+        "src/mono/wasm",
+        "src/tasks/Microsoft.NET.Sdk.WebAssembly.Pack.Tasks",
+        "src/wasm/testassets",
+        "src/coreclr/hosts"
       ],
       "top_area_labels": [
         "area-System.Runtime.InteropServices.JavaScript",
+        "area-CodeGen-coreclr",
         "area-ReadyToRun",
         "area-Build-mono",
-        "area-Diagnostics-coreclr",
         "area-Host"
       ]
     },
@@ -747,22 +718,21 @@
       "top_area_labels": []
     },
     "radekdoulik": {
-      "merge_count": 3,
+      "merge_count": 2,
       "top_paths": [
         "src/mono/wasm",
         "src/tasks/Microsoft.NET.Sdk.WebAssembly.Pack.Tasks",
         "src/wasm/Wasm.Build.Tests",
         "src/mono/nuget",
         "src/wasm/packaging",
-        "eng/pipelines/common",
         "docs/workflow/testing",
+        "eng/pipelines/common",
         "eng/pipelines/libraries",
         "eng/WasmRuntimePack.targets",
         "src/installer/pkg"
       ],
       "top_area_labels": [
-        "area-Build-mono",
-        "area-Infrastructure-coreclr"
+        "area-Build-mono"
       ]
     },
     "rbhanda": {
@@ -784,14 +754,15 @@
       ]
     },
     "rcj1": {
-      "merge_count": 16,
+      "merge_count": 20,
       "top_paths": [
         "src/native/managed",
         "src/coreclr/debug",
-        "src/tests/JIT",
         "src/coreclr/jit",
+        "src/tests/JIT",
         "docs/design/datacontracts",
-        "src/coreclr/dlls"
+        "src/coreclr/dlls",
+        "src/coreclr/vm"
       ],
       "top_area_labels": [
         "area-Diagnostics-coreclr",
@@ -823,25 +794,25 @@
     "rosebyte": {
       "merge_count": 1,
       "top_paths": [
-        "src/libraries/Microsoft.Extensions.Options"
+        "src/libraries/Microsoft.Extensions.Logging.Console"
       ],
       "top_area_labels": [
-        "area-Extensions-Options"
+        "area-Extensions-Logging"
       ]
     },
     "rzikm": {
-      "merge_count": 30,
+      "merge_count": 25,
       "top_paths": [
         "src/native/external",
         "src/libraries/System.Net.Security",
         "src/libraries/Common",
-        "src/libraries/System.IO.Compression",
-        "src/libraries/System.Formats.Tar",
         "src/libraries/System.Net.Http",
-        "src/native/libs",
         "src/libraries/System.IO.Packaging",
         "src/libraries/System.Net.Mail",
-        "src/libraries/System.Net.Quic"
+        "src/libraries/System.Net.Quic",
+        "src/native/libs",
+        "src/libraries/System.Formats.Tar",
+        "src/libraries/System.IO.Compression"
       ],
       "top_area_labels": [
         "area-System.Net.Security",
@@ -887,27 +858,12 @@
       "top_area_labels": []
     },
     "stephentoub": {
-      "merge_count": 7,
-      "top_paths": [
-        "src/libraries/System.Numerics.Tensors",
-        "src/libraries/System.Runtime",
-        "src/libraries/System.Private.CoreLib",
-        "src/libraries/System.Private.DataContractSerialization",
-        "src/libraries/System.Formats.Cbor",
-        "src/libraries/System.Runtime.Serialization.Xml",
-        "src/libraries/System.IO.Compression",
-        "src/libraries/System.Net.Primitives",
-        "src/libraries/System.Private.Xml"
-      ],
-      "top_area_labels": [
-        "area-Serialization",
-        "area-System.Numerics.Tensors",
-        "area-System.Formats.Cbor",
-        "area-System.IO"
-      ]
+      "merge_count": 0,
+      "top_paths": [],
+      "top_area_labels": []
     },
     "steveisok": {
-      "merge_count": 17,
+      "merge_count": 16,
       "top_paths": [
         "src/coreclr/debug",
         "src/libraries/System.Diagnostics.DiagnosticSource",
@@ -917,8 +873,8 @@
         "src/coreclr/vm",
         "src/libraries/System.Net.Http",
         "docs/design/coreclr",
-        "src/coreclr/dlls",
-        "src/coreclr/System.Private.CoreLib"
+        "src/coreclr/System.Private.CoreLib",
+        "src/libraries/Microsoft.Extensions.Hosting.WindowsServices"
       ],
       "top_area_labels": [
         "area-Diagnostics-coreclr",
@@ -929,25 +885,24 @@
       ]
     },
     "svick": {
-      "merge_count": 11,
+      "merge_count": 8,
       "top_paths": [
-        "src/libraries/Microsoft.Extensions.Configuration.Binder",
         "src/libraries/Common",
         "src/libraries/System.Net.Security",
         "src/libraries/Microsoft.Extensions.Logging.Abstractions",
         "src/native/libs",
-        "src/libraries/Microsoft.Extensions.Hosting",
-        "src/libraries/Microsoft.Extensions.FileSystemGlobbing",
+        "src/libraries/Microsoft.Extensions.FileProviders.Physical",
         "src/libraries/Microsoft.Extensions.Logging.EventSource",
         "src/libraries/System.Net.Quic",
-        "src/libraries/Microsoft.Extensions.Caching.Abstractions"
+        "src/libraries/Microsoft.Extensions.Caching.Abstractions",
+        "src/libraries/Microsoft.Extensions.Configuration.Abstractions",
+        "src/libraries/Microsoft.Extensions.DependencyInjection"
       ],
       "top_area_labels": [
         "area-System.Net.Security",
-        "area-Extensions-Configuration",
         "area-Extensions-Logging",
         "area-Extensions-FileSystem",
-        "area-Extensions-Hosting"
+        "area-Meta"
       ]
     },
     "tannergooding": {
@@ -969,12 +924,13 @@
       ]
     },
     "tarekgh": {
-      "merge_count": 12,
+      "merge_count": 9,
       "top_paths": [
-        "src/libraries/System.Runtime",
         "src/libraries/System.Private.CoreLib",
+        "src/libraries/System.Runtime",
         "src/libraries/System.DirectoryServices.AccountManagement",
         "src/libraries/System.Text.Encoding.CodePages",
+        "src/native/libs",
         "src/libraries/System.Diagnostics.DiagnosticSource"
       ],
       "top_area_labels": [
@@ -986,7 +942,7 @@
       ]
     },
     "tommcdon": {
-      "merge_count": 7,
+      "merge_count": 8,
       "top_paths": [
         "src/coreclr/debug",
         "src/coreclr/vm",
@@ -1006,10 +962,10 @@
       ]
     },
     "vcsjones": {
-      "merge_count": 14,
+      "merge_count": 13,
       "top_paths": [
-        "src/libraries/System.Security.Cryptography",
         "src/libraries/Common",
+        "src/libraries/System.Security.Cryptography",
         "src/native/libs",
         "src/libraries/System.Formats.Cbor",
         ".github/workflows/backport.yml"
@@ -1021,75 +977,69 @@
       ]
     },
     "vitek-karas": {
-      "merge_count": 3,
+      "merge_count": 1,
       "top_paths": [
         ".github/workflows/ci-failure-fix.lock.yml",
-        ".github/workflows/evals",
-        ".github/workflows/ci-failure-fix.md",
-        ".github/agents/agentic-workflows.agent.md",
-        ".github/aw/actions-lock.json",
-        ".github/workflows/breaking-change-doc.lock.yml",
-        ".github/workflows/breaking-change-doc.md",
-        ".github/workflows/ci-failure-scan-feedback.lock.yml",
-        ".github/workflows/ci-failure-scan.lock.yml",
-        ".github/workflows/closed-issue-reference-check.lock.yml"
+        ".github/workflows/ci-failure-fix.md"
       ],
       "top_area_labels": [
-        "area-Infrastructure",
-        "area-skills"
+        "area-Infrastructure"
       ]
     },
     "ViveliDuCh": {
-      "merge_count": 26,
+      "merge_count": 11,
       "top_paths": [
-        "eng/Version.Details.xml",
-        "eng/Versions.props",
         "src/native/external",
         "src/libraries/System.Net.HttpListener",
-        "src/mono/wasm",
-        ".config/dotnet-tools.json",
-        "eng/Version.Details.props",
-        "global.json",
+        "eng/Versions.props",
+        "eng/Version.Details.xml",
         "src/libraries/System.Net.Sockets",
-        "eng/common/core-templates"
+        ".config/dotnet-tools.json",
+        "global.json",
+        ".github/skills/pr-failure-scan",
+        "eng/common/core-templates",
+        "eng/Version.Details.props"
       ],
       "top_area_labels": [
         "area-codeflow",
         "area-System.Security",
-        "area-Build-mono",
         "area-skills",
-        "area-System.DateTime"
+        "area-System.Net"
       ]
     },
     "VSadov": {
-      "merge_count": 5,
+      "merge_count": 6,
       "top_paths": [
         "src/coreclr/gc",
-        "src/coreclr/vm",
+        "src/libraries/System.Private.CoreLib",
         "src/native/libs",
         "src/coreclr/nativeaot",
-        "src/libraries/System.Private.CoreLib",
+        "src/libraries/System.Threading",
         "src/tests/GC",
         "src/coreclr/System.Private.CoreLib",
-        "src/tests/async",
-        "src/tests/CoreMangLib",
-        "src/tests/readytorun"
+        "src/coreclr/vm",
+        "src/tests/async"
       ],
       "top_area_labels": [
+        "area-System.Threading",
         "area-VM-coreclr",
-        "area-GC-coreclr",
-        "area-System.Threading"
+        "area-GC-coreclr"
       ]
     },
     "wfurt": {
-      "merge_count": 2,
+      "merge_count": 4,
       "top_paths": [
-        "src/libraries/System.Net.Primitives",
+        "src/libraries/System.Net.Security",
+        "src/native/libs",
         "src/libraries/Common",
+        "src/libraries/System.Net.Primitives",
+        "src/libraries/System.Net.Quic",
         "src/libraries/System.Net.NetworkInformation"
       ],
       "top_area_labels": [
-        "area-System.Net"
+        "area-System.Net",
+        "area-System.Net.Quic",
+        "area-System.Net.Security"
       ]
     }
   },
@@ -1100,18 +1050,18 @@
       "top_area_labels": []
     },
     "akoeplinger": {
-      "merge_count": 103,
+      "merge_count": 94,
       "top_paths": [
         "eng/Version.Details.xml",
-        "global.json",
-        "eng/Version.Details.props",
         "eng/common/core-templates",
+        "eng/Version.Details.props",
+        "global.json",
         "src/Microsoft.DotNet.Helix/JobMonitor",
         "Directory.Packages.props",
-        "eng/Versions.props",
         "src/Microsoft.DotNet.Build.Tasks.Workloads/src",
-        ".config/dotnet-tools.json",
-        "src/Microsoft.DotNet.Helix/Sdk.Tests"
+        "eng/Versions.props",
+        "src/Microsoft.DotNet.Helix/Sdk.Tests",
+        ".config/dotnet-tools.json"
       ],
       "top_area_labels": []
     },
@@ -1121,8 +1071,10 @@
       "top_area_labels": []
     },
     "dkurepa": {
-      "merge_count": 0,
-      "top_paths": [],
+      "merge_count": 1,
+      "top_paths": [
+        "eng/common/cross"
+      ],
       "top_area_labels": []
     },
     "ellahathaway": {
@@ -1152,9 +1104,10 @@
       "top_area_labels": []
     },
     "jkoritzinsky": {
-      "merge_count": 1,
+      "merge_count": 3,
       "top_paths": [
         "src/Microsoft.DotNet.CMake.Sdk/src",
+        "eng/common/cross",
         "src/Microsoft.DotNet.CMake.Sdk.Tests/ConfigureFingerprintTests.cs",
         "src/Microsoft.DotNet.CMake.Sdk.Tests/CreateCMakeFileApiQueryTests.cs",
         "src/Microsoft.DotNet.CMake.Sdk.Tests/ExecWithMutexTests.cs",
@@ -1162,8 +1115,15 @@
         "src/Microsoft.DotNet.CMake.Sdk.Tests/Microsoft.DotNet.CMake.Sdk.Tests.csproj",
         "src/Microsoft.DotNet.CMake.Sdk/build",
         "src/Microsoft.DotNet.CMake.Sdk/Microsoft.DotNet.CMake.Sdk.csproj",
-        "src/Microsoft.DotNet.CMake.Sdk/README.md",
-        "src/Microsoft.DotNet.CMake.Sdk/sdk"
+        "src/Microsoft.DotNet.CMake.Sdk/README.md"
+      ],
+      "top_area_labels": []
+    },
+    "jkotas": {
+      "merge_count": 3,
+      "top_paths": [
+        "eng/common/cross",
+        "eng/common/native"
       ],
       "top_area_labels": []
     },
@@ -1182,7 +1142,7 @@
       "top_area_labels": []
     },
     "MichaelSimons": {
-      "merge_count": 1,
+      "merge_count": 2,
       "top_paths": [
         ".github/ISSUE_TEMPLATE/z-build-break-infrastructure-issue-template.yml",
         "Documentation/AzureDevOps/TestReportingQueries.md",
@@ -1198,40 +1158,43 @@
       "top_area_labels": []
     },
     "missymessa": {
-      "merge_count": 39,
+      "merge_count": 33,
       "top_paths": [
         "eng/common/core-templates",
-        ".vault-config/product-builds-engkeyvault.yaml",
         "src/Microsoft.DotNet.Helix/Sdk",
+        ".vault-config/product-builds-engkeyvault.yaml",
         "Documentation/OneLocBuild.md",
         "Documentation/OneLocBuildGitHubApp.md",
         "eng/common/Get-GitHubAppToken.ps1",
         "Documentation/AzureDevOps/SendingJobsToHelix.md",
-        "eng/validate-promotion.yml",
         "eng/validate-sdk.yml",
-        "eng/common/templates"
+        "eng/common/templates",
+        "eng/common/templates-official"
       ],
       "top_area_labels": []
     },
     "mmitche": {
-      "merge_count": 29,
+      "merge_count": 23,
       "top_paths": [
         "eng/common/core-templates",
         "src/Microsoft.DotNet.Build.Tasks.Feed/src",
-        "src/Microsoft.DotNet.Helix/Sdk.Tests",
-        "eng/Version.Details.xml",
-        "src/Microsoft.DotNet.Arcade.Sdk/tools",
-        "src/Microsoft.DotNet.Helix/JobMonitor",
         "azure-pipelines-pr.yml",
         "eng/common/redact-logs.ps1",
         "eng/common/redact-logs.sh",
-        "global.json"
+        "eng/Version.Details.xml",
+        "eng/common/templates",
+        "src/Microsoft.DotNet.Arcade.Sdk/tools",
+        "src/Microsoft.DotNet.Helix/Sdk",
+        "src/Microsoft.DotNet.Helix/Sdk.Tests"
       ],
       "top_area_labels": []
     },
     "mthalman": {
-      "merge_count": 0,
-      "top_paths": [],
+      "merge_count": 1,
+      "top_paths": [
+        "eng/common/cross",
+        "eng/configure-toolset.sh"
+      ],
       "top_area_labels": []
     },
     "NikolaMilosavljevic": {
@@ -1240,7 +1203,7 @@
       "top_area_labels": []
     },
     "premun": {
-      "merge_count": 14,
+      "merge_count": 12,
       "top_paths": [
         "src/Microsoft.DotNet.Helix/JobMonitor",
         "src/Microsoft.DotNet.Helix/Sdk.Tests",
@@ -1261,18 +1224,18 @@
       "top_area_labels": []
     },
     "ViktorHofer": {
-      "merge_count": 29,
+      "merge_count": 36,
       "top_paths": [
+        "src/Microsoft.DotNet.Build.Tasks.Packaging/src",
+        "src/Microsoft.DotNet.Build.Tasks.Packaging/tests",
         "eng/Version.Details.xml",
-        "eng/Version.Details.props",
-        "src/Microsoft.DotNet.Arcade.Sdk/tools",
         "Directory.Packages.props",
+        "eng/Version.Details.props",
         "global.json",
+        "src/Microsoft.DotNet.Arcade.Sdk/tools",
         "Documentation/ArcadeSdk.md",
         "eng/common/tools.ps1",
-        "eng/common/tools.sh",
-        "src/Microsoft.DotNet.Arcade.Sdk/src",
-        "src/Microsoft.DotNet.Build.Tasks.Installers/build"
+        "eng/common/tools.sh"
       ],
       "top_area_labels": []
     },
@@ -1291,14 +1254,15 @@
       "top_area_labels": []
     },
     "YuliiaKovalova": {
-      "merge_count": 3,
+      "merge_count": 4,
       "top_paths": [
         ".github/workflows/shared",
         ".github/workflows/build-failure-analysis-command.lock.yml",
         ".github/workflows/build-failure-analysis.lock.yml",
-        ".github/aw/actions-lock.json",
         ".github/workflows/build-failure-analysis-command.md",
         ".github/workflows/build-failure-analysis.md",
+        ".github/aw/actions-lock.json",
+        ".github/agents/build-failure-analyst.agent.md",
         ".github/workflows/update-default-versions.lock.yml"
       ],
       "top_area_labels": []
@@ -1306,7 +1270,7 @@
   },
   "microsoft/aspire": {
     "adamint": {
-      "merge_count": 158,
+      "merge_count": 188,
       "top_paths": [
         "src/Aspire.Cli/Resources",
         "src/Aspire.Dashboard/Resources",
@@ -1314,16 +1278,16 @@
         "src/Aspire.Cli/Commands",
         "tests/Aspire.Cli.Tests/Commands",
         "tests/Aspire.Cli.Tests/Snapshots",
-        "tests/Aspire.Hosting.Azure.Tests/Snapshots",
-        "src/Aspire.Cli/Templating",
         "src/Aspire.Hosting/Resources",
-        "extension/loc/xlf"
+        "extension/loc/xlf",
+        "src/Aspire.Cli/Projects",
+        "tests/Aspire.Hosting.Azure.Tests/Snapshots"
       ],
       "top_area_labels": [
         "area-cli",
         "area-integrations",
-        "area-dashboard",
         "area-engineering-systems",
+        "area-dashboard",
         "area-codeflow"
       ]
     },
@@ -1338,46 +1302,43 @@
       "top_area_labels": []
     },
     "DamianEdwards": {
-      "merge_count": 11,
+      "merge_count": 7,
       "top_paths": [
-        "src/Aspire.ProjectTemplates/templates",
-        "src/Aspire.Hosting.DevTunnels/Resources",
         "src/Aspire.Hosting/Resources",
         "src/Aspire.Hosting.AppHost/build",
-        "eng/common/core-templates",
         ".github/extensions/aspire-team-app",
-        "tests/Aspire.Hosting.DevTunnels.Tests/Snapshots",
         "tests/Aspire.Hosting.Sdk.Tests/AppHostSdkTargetsTests.cs",
-        "docs/ci/template-component-governance.md",
-        "docs/contributing.md"
+        ".github/workflows/cli-starter-validation.yml",
+        "docs/contributing.md",
+        "docs/list-of-diagnostics.md",
+        "docs/migrate-from-apphost-sdk.md",
+        "eng/github-ci/test-trigger-map.yml",
+        "eng/scripts/cli-starter-validation.ps1"
       ],
       "top_area_labels": [
-        "area-templates",
-        "area-cli",
-        "area-integrations",
         "area-testing"
       ]
     },
     "danegsta": {
-      "merge_count": 28,
+      "merge_count": 26,
       "top_paths": [
         "src/Aspire.Cli/Resources",
         "tests/Aspire.Cli.Tests/Snapshots",
-        "tests/Aspire.Hosting.Tests/Dcp",
         "src/Aspire.Hosting/Dcp",
-        "src/Aspire.Cli/Projects",
-        "tests/Aspire.Cli.Tests/Commands",
+        "tests/Aspire.Hosting.Tests/Dcp",
         "tests/Aspire.Hosting.Docker.Tests/Snapshots",
         ".github/extensions/aspire-team-app",
-        "tests/Aspire.Cli.Tests/Projects",
-        "tests/Aspire.Hosting.Azure.EntraId.Tests/Snapshots"
+        "tests/Aspire.Cli.Tests/Commands",
+        "tests/Aspire.Hosting.Azure.EntraId.Tests/Snapshots",
+        "src/Aspire.Hosting/Publishing",
+        "tests/Aspire.Hosting.Tests/Publishing"
       ],
       "top_area_labels": [
         "area-cli",
         "area-app-model",
         "area-codeflow",
-        "area-orchestrator",
-        "area-engineering-systems"
+        "area-integrations",
+        "area-orchestrator"
       ]
     },
     "davidfowl": {
@@ -1408,29 +1369,29 @@
       "top_area_labels": []
     },
     "eerhardt": {
-      "merge_count": 81,
+      "merge_count": 79,
       "top_paths": [
         "tests/Aspire.Hosting.Azure.Tests/Snapshots",
         "tests/Aspire.Hosting.Azure.EntraId.Tests/Snapshots",
         "src/Aspire.Cli/Resources",
         "src/Aspire.Hosting.Azure.EntraId/Provisioning",
         "tests/PolyglotAppHosts/Aspire.Hosting.Azure.EntraId",
-        "Directory.Packages.props",
-        "src/Aspire.Hosting/ApplicationModel",
         "src/Aspire.Hosting/Pipelines",
+        "src/Aspire.Hosting/ApplicationModel",
+        "Directory.Packages.props",
         "src/Aspire.Hosting.Azure/Resources",
         "src/Aspire.ProjectTemplates/templates"
       ],
       "top_area_labels": [
         "area-integrations",
         "area-cli",
-        "area-dashboard",
         "area-engineering-systems",
+        "area-dashboard",
         "area-vscode-extension"
       ]
     },
     "ellahathaway": {
-      "merge_count": 43,
+      "merge_count": 42,
       "top_paths": [
         "src/Aspire.Cli/Resources",
         "src/Aspire.Cli/Agents",
@@ -1452,17 +1413,17 @@
       ]
     },
     "IEvangelist": {
-      "merge_count": 61,
+      "merge_count": 60,
       "top_paths": [
         "src/Aspire.Dashboard/Resources",
         "src/Aspire.Dashboard/Components",
+        "src/Aspire.Cli/Resources",
         ".github/workflows/pr-docs-check",
         "src/Aspire.Cli/Templating",
         "tests/Aspire.Cli.Tests/Snapshots",
         "tests/Aspire.Hosting.CodeGeneration.Go.Tests/Snapshots",
-        "src/Aspire.Cli/Resources",
-        "tests/Aspire.Dashboard.Playwright.Tests/Integration",
         "tests/Aspire.Cli.Tests/Commands",
+        "tests/Aspire.Dashboard.Playwright.Tests/Integration",
         "extension/src/test"
       ],
       "top_area_labels": [
@@ -1470,33 +1431,33 @@
         "area-cli",
         "area-integrations",
         "area-engineering-systems",
-        "area-codeflow"
+        "area-vscode-extension"
       ]
     },
     "JamesNK": {
-      "merge_count": 162,
+      "merge_count": 163,
       "top_paths": [
         "src/Aspire.Cli/Resources",
         "src/Aspire.Dashboard/Resources",
         "src/Aspire.Dashboard/Components",
         "tests/Aspire.Cli.Tests/Snapshots",
         "tests/Aspire.Cli.Tests/Commands",
+        "tests/AnalyzeCiFailure.Tests/Snapshots",
         "src/Aspire.Cli/Commands",
-        "src/Aspire.Dashboard/Model",
-        "tests/Aspire.Dashboard.Components.Tests/Pages",
         "tests/Aspire.Hosting.Kubernetes.Tests/Snapshots",
+        "tests/Aspire.Dashboard.Components.Tests/Pages",
         "tests/Aspire.Dashboard.Components.Tests/Layout"
       ],
       "top_area_labels": [
         "area-dashboard",
         "area-cli",
         "area-engineering-systems",
-        "area-app-model",
-        "area-integrations"
+        "area-integrations",
+        "area-app-model"
       ]
     },
     "joperezr": {
-      "merge_count": 112,
+      "merge_count": 107,
       "top_paths": [
         "src/Aspire.Cli/Resources",
         "src/Aspire.Dashboard/Components",
@@ -1506,36 +1467,36 @@
         "src/Aspire.Cli/Commands",
         "tests/Aspire.Cli.Tests/Snapshots",
         "src/Aspire.Cli/Agents",
-        "extension/src/test",
-        "src/Aspire.Cli/Projects"
+        "tests/Aspire.Hosting.Docker.Tests/Snapshots",
+        "extension/src/test"
       ],
       "top_area_labels": [
-        "area-dashboard",
         "area-cli",
+        "area-dashboard",
         "area-integrations",
         "area-engineering-systems",
         "area-app-model"
       ]
     },
     "karolz-ms": {
-      "merge_count": 26,
+      "merge_count": 27,
       "top_paths": [
-        "src/Aspire.Cli/Resources",
-        "src/Aspire.Hosting/Dcp",
         "extension/src/test",
+        "src/Aspire.Cli/Resources",
+        "extension/loc/xlf",
+        "src/Aspire.Hosting/Dcp",
         "tests/Aspire.Hosting.Tests/Dcp",
+        "extension/src/debugger",
+        "src/Aspire.Hosting/ApplicationModel",
         "docs/plans/project-v2-csharpprogram-watch.md",
         "extension/src/test-e2e",
-        "src/Aspire.Hosting/ApplicationModel",
-        "tests/Aspire.Cli.Tests/TestServices",
-        "tests/Aspire.Hosting.Dotnet.Tests/DotnetProjectBuildCoordinatorTests.cs",
-        "src/Aspire.Hosting.Dotnet/DotnetProjectBuildCoordinator.cs"
+        "extension/src/testing"
       ],
       "top_area_labels": [
         "area-cli",
+        "area-integrations",
         "area-app-model",
         "area-codeflow",
-        "area-integrations",
         "area-dashboard"
       ]
     },
@@ -1562,40 +1523,40 @@
       ]
     },
     "mitchdenny": {
-      "merge_count": 107,
+      "merge_count": 96,
       "top_paths": [
         "src/Aspire.Cli/Resources",
         "tests/Aspire.Hosting.Azure.Kubernetes.Tests/Snapshots",
         "tests/Aspire.Cli.Tests/Snapshots",
         "tests/Aspire.Hosting.Azure.Tests/Snapshots",
-        "src/Aspire.Dashboard/Resources",
         "src/Aspire.Hosting/Pipelines",
         "tests/Aspire.Cli.Tests/Commands",
-        "src/Aspire.Dashboard/Components",
         "tests/Aspire.Hosting.Kubernetes.Tests/Snapshots",
-        "src/Aspire.Cli/Commands"
+        "src/Aspire.Cli/Commands",
+        "src/Aspire.Hosting/ApplicationModel",
+        "src/Aspire.Cli/Templating"
       ],
       "top_area_labels": [
         "area-cli",
         "area-integrations",
         "area-dashboard",
         "area-deployment",
-        "area-app-model"
+        "area-engineering-systems"
       ]
     },
     "radical": {
-      "merge_count": 98,
+      "merge_count": 92,
       "top_paths": [
         "tests/AnalyzeCiFailure.Tests/Snapshots",
-        "tests/Infrastructure.Tests/WorkflowScripts",
         "src/Aspire.Dashboard/Resources",
-        "tests/Aspire.Dashboard.Playwright.Tests/Integration",
         "src/Aspire.Dashboard/Components",
-        "tests/Infrastructure.Tests/TestTriggerMap",
         "tests/Aspire.Acquisition.Tests/Scripts",
-        "tests/Infrastructure.Tests/Pipelines",
+        "tests/Aspire.Dashboard.Playwright.Tests/Integration",
         "src/Aspire.Cli/Templating",
-        ".github/extensions/aspire-team-app"
+        ".github/extensions/aspire-team-app",
+        "tests/Infrastructure.Tests/TestTriggerMap",
+        "eng/github-ci/test-trigger-map.yml",
+        "extension/src/test"
       ],
       "top_area_labels": [
         "area-engineering-systems",
@@ -1627,8 +1588,8 @@
       "top_area_labels": [
         "area-dashboard",
         "area-cli",
-        "area-engineering-systems",
         "area-integrations",
+        "area-engineering-systems",
         "area-app-model"
       ]
     },
@@ -1672,28 +1633,29 @@
       "top_area_labels": []
     },
     "akoeplinger": {
-      "merge_count": 12,
+      "merge_count": 17,
       "top_paths": [
-        "src/ProjectTemplates/Web.ItemTemplates",
+        "src/SignalR/clients",
         "src/Components/test",
+        "src/Shared/E2ETesting",
+        "src/ProjectTemplates/Web.ItemTemplates",
         "src/Http/WebUtilities",
+        "package-lock.json",
+        "package.json",
         "src/Components/Authorization",
         "src/Components/Testing",
-        "src/Identity/UI",
-        "src/Middleware/Localization",
-        "src/Servers/Kestrel",
-        "eng/Versions.props",
-        "src/Components/Endpoints"
+        "src/Components/Web.JS"
       ],
       "top_area_labels": [
         "area-infrastructure",
-        "area-commandlinetools",
         "area-blazor",
+        "area-commandlinetools",
+        "area-signalr",
         "area-runtime"
       ]
     },
     "BrennanConroy": {
-      "merge_count": 34,
+      "merge_count": 35,
       "top_paths": [
         "src/Servers/Kestrel",
         "src/SignalR/server",
@@ -1702,9 +1664,9 @@
         "src/SignalR/perf",
         "src/Servers/HttpSys",
         "src/Components/test",
+        "src/Shared/test",
         "src/Http/Headers",
-        "src/Mvc/Mvc.Testing",
-        "src/Shared/ConnectionEndpointTags.cs"
+        "src/Mvc/Mvc.Testing"
       ],
       "top_area_labels": [
         "area-networking",
@@ -1730,7 +1692,7 @@
       "top_area_labels": []
     },
     "dariatiurina": {
-      "merge_count": 14,
+      "merge_count": 15,
       "top_paths": [
         "src/Components/test",
         "src/Components/Web.JS",
@@ -1738,8 +1700,7 @@
         "src/Components/Web",
         "Directory.Packages.props",
         "src/Components/AI",
-        "src/Components/QuickGrid",
-        "src/Components/Shared"
+        "src/Components/QuickGrid"
       ],
       "top_area_labels": [
         "area-blazor",
@@ -1769,18 +1730,18 @@
       ]
     },
     "DeagleGross": {
-      "merge_count": 58,
+      "merge_count": 57,
       "top_paths": [
         ".github/workflows/pr-docs-check",
         "src/Validation/test",
         "src/DataProtection/DataProtection",
         "src/Http/Http",
         "src/Http/Headers",
-        ".github/workflows/pr-docs-check.lock.yml",
-        ".github/workflows/pr-docs-check.md",
         "src/Middleware/OutputCaching",
+        "src/Servers/Kestrel",
         "src/Http/WebUtilities",
-        "src/Servers/Kestrel"
+        ".github/workflows/pr-docs-check.lock.yml",
+        ".github/workflows/pr-docs-check.md"
       ],
       "top_area_labels": [
         "area-networking",
@@ -1807,24 +1768,24 @@
       "top_area_labels": [
         "area-networking",
         "area-auth",
-        "area-hosting",
         "area-routing",
-        "area-signalr"
+        "area-signalr",
+        "area-hosting"
       ]
     },
     "ilonatommy": {
-      "merge_count": 46,
+      "merge_count": 40,
       "top_paths": [
         "src/Components/Platform",
         "src/Components/test",
         "src/ProjectTemplates/Web.ProjectTemplates",
         "src/Components/QuickGrid",
-        "src/Components/Web",
-        "src/ProjectTemplates/test",
         ".github/skills/port-components-platform-api",
-        "src/Components/Web.JS",
+        "src/Components/Web",
         "src/Identity/UI",
-        "eng/skill-evals/port-components-platform-api"
+        "src/ProjectTemplates/test",
+        "eng/skill-evals/port-components-platform-api",
+        "src/Components/Web.JS"
       ],
       "top_area_labels": [
         "area-blazor",
@@ -1839,13 +1800,13 @@
       "top_area_labels": []
     },
     "javiercn": {
-      "merge_count": 15,
+      "merge_count": 14,
       "top_paths": [
         "src/Mvc/Mvc.TagHelpers",
         "src/Servers/Kestrel",
         "src/Middleware/ResponseCaching",
-        "src/Components/Endpoints",
         "src/SignalR/common",
+        "src/Components/Endpoints",
         "src/Testing/src",
         ".github/copilot-instructions.md",
         ".github/instructions/components.instructions.md",
@@ -1897,7 +1858,7 @@
       "top_area_labels": []
     },
     "maraf": {
-      "merge_count": 47,
+      "merge_count": 50,
       "top_paths": [
         "src/Components/Platform",
         "eng/Version.Details.props",
@@ -1905,10 +1866,10 @@
         ".config/dotnet-tools.json",
         "global.json",
         "NuGet.config",
-        "eng/common/core-templates",
         "src/Components/test",
+        "eng/common/core-templates",
         "src/Components/Web.JS",
-        "src/Components/dotnet-runtime-js"
+        "src/Components/Endpoints"
       ],
       "top_area_labels": [
         "area-infrastructure",
@@ -1917,22 +1878,23 @@
       ]
     },
     "mariam-abdulla": {
-      "merge_count": 16,
+      "merge_count": 28,
       "top_paths": [
         "src/Validation/test",
+        "src/Servers/Kestrel",
         "src/ProjectTemplates/Web.ProjectTemplates",
-        "package-lock.json",
-        "package.json",
-        "src/Components/Shared.JS",
-        "eng/Versions.props",
-        "src/Middleware/NodeServices",
-        "src/Middleware/SpaServices",
-        "src/submodules/googletest",
-        "src/submodules/MessagePack-CSharp"
+        "eng/common/core-templates",
+        "src/Identity/EntityFrameworkCore",
+        "src/Components/Endpoints",
+        "src/Servers/IIS",
+        "src/Features/JsonPatch",
+        "src/Identity/Core",
+        "src/Identity/test"
       ],
       "top_area_labels": [
         "area-infrastructure",
-        "area-networking"
+        "area-networking",
+        "area-runtime"
       ]
     },
     "mikekistler": {
@@ -1941,18 +1903,18 @@
       "top_area_labels": []
     },
     "mmitche": {
-      "merge_count": 14,
+      "merge_count": 13,
       "top_paths": [
         "src/Security/Authentication",
         ".azure/pipelines/ci-public.yml",
         ".azure/pipelines/ci.yml",
         ".azure/pipelines/jobs",
-        "src/SignalR/clients",
         ".azure/pipelines/ci-unofficial.yml",
         ".azure/pipelines/helix-matrix.yml",
         ".azure/pipelines/identitymodel-helix-matrix.yml",
         ".azure/pipelines/template-tests-pr.yml",
-        "eng/Versions.props"
+        "eng/Versions.props",
+        "src/Servers/Kestrel"
       ],
       "top_area_labels": [
         "area-commandlinetools",
@@ -1960,13 +1922,15 @@
       ]
     },
     "oroztocil": {
-      "merge_count": 4,
+      "merge_count": 5,
       "top_paths": [
         ".github/workflows/pr-attention-pulse-tests",
         ".github/workflows/pr-attention-pulse",
         "src/Components/Components",
+        "src/Components/test",
         "src/Components/WebAssembly",
         "src/Components/Endpoints",
+        "src/Components/Web.JS",
         "src/ProjectTemplates/Web.ProjectTemplates"
       ],
       "top_area_labels": [
@@ -1974,15 +1938,18 @@
       ]
     },
     "pavelsavara": {
-      "merge_count": 4,
+      "merge_count": 6,
       "top_paths": [
         "src/Components/WebAssembly",
+        "src/Components/Web.JS",
+        "src/Components/test",
+        "src/Components/Samples",
+        "src/Components/JSInterop",
         "src/Components/Server",
         "src/Components/Shared",
-        "src/Components/test",
         "src/Components/Components",
-        "src/Components/Web.JS",
-        "src/Components/WebView"
+        "Directory.Packages.props",
+        "eng/Version.Details.props"
       ],
       "top_area_labels": [
         "area-blazor"
@@ -1992,15 +1959,15 @@
       "merge_count": 46,
       "top_paths": [
         "eng/skill-evals/review-candidate-verifier",
+        "eng/skill-evals/code-review",
         ".github/skills/review-pull-request",
         ".github/workflows/pr-attention-pulse-tests",
-        "eng/skill-evals/code-review",
-        ".github/skills/pr-attention-queue",
         "eng/skill-evals/review-pull-request",
         ".github/workflows/tests",
         ".github/workflows/pull-request-review.lock.yml",
         ".github/workflows/pull-request-review.md",
-        ".github/workflows/pr-attention-pulse"
+        ".github/workflows/pr-attention-pulse",
+        "eng/skill-evals/l3"
       ],
       "top_area_labels": [
         "area-infrastructure",
@@ -2063,16 +2030,9 @@
       ]
     },
     "rolandVi": {
-      "merge_count": 2,
-      "top_paths": [
-        "src/Identity/Core",
-        "src/ProjectTemplates/Web.ProjectTemplates",
-        "src/ProjectTemplates/test",
-        "src/Identity/test"
-      ],
-      "top_area_labels": [
-        "area-identity"
-      ]
+      "merge_count": 0,
+      "top_paths": [],
+      "top_area_labels": []
     },
     "SamMonoRT": {
       "merge_count": 1,
@@ -2084,18 +2044,18 @@
       ]
     },
     "wtgodbe": {
-      "merge_count": 277,
+      "merge_count": 245,
       "top_paths": [
-        "src/Servers/Kestrel",
         "src/Security/Authentication",
+        "src/Servers/Kestrel",
         "src/Components/test",
-        "src/Components/AI",
         "eng/Version.Details.xml",
-        "eng/Version.Details.props",
         "src/ProjectTemplates/Web.ItemTemplates",
+        "src/SignalR/common",
+        "eng/Version.Details.props",
+        "src/Validation/test",
         "global.json",
-        ".config/dotnet-tools.json",
-        "src/SignalR/common"
+        ".config/dotnet-tools.json"
       ],
       "top_area_labels": [
         "area-infrastructure",
@@ -2163,7 +2123,7 @@
       "top_area_labels": []
     },
     "danroth27": {
-      "merge_count": 23,
+      "merge_count": 22,
       "top_paths": [
         "release-notes/11.0/preview",
         ".github/skills/release-notes",
@@ -2242,16 +2202,15 @@
       "top_area_labels": []
     },
     "mairaw": {
-      "merge_count": 3,
+      "merge_count": 2,
       "top_paths": [
         "release-notes/11.0/README.md",
-        "release-notes/5.0/5.0-supported-os.md",
         "release-notes/README.md"
       ],
       "top_area_labels": []
     },
     "rbhanda": {
-      "merge_count": 9,
+      "merge_count": 8,
       "top_paths": [
         "release-notes/10.0/10.0.15",
         "release-notes/8.0/8.0.34",
@@ -2305,7 +2264,7 @@
   },
   "dotnet/csharplang": {
     "333fred": {
-      "merge_count": 10,
+      "merge_count": 11,
       "top_paths": [
         "meetings/2026/README.md",
         "meetings/working-groups/discriminated-unions",
@@ -2338,13 +2297,12 @@
       "top_area_labels": []
     },
     "jjonescz": {
-      "merge_count": 10,
+      "merge_count": 9,
       "top_paths": [
         "proposals/unsafe-evolution.md",
         "proposals/data-carrying-enums.md",
         "proposals/enum-members.md",
-        "meetings/working-groups/discriminated-unions",
-        "proposals/csharp-14.0/ignored-directives.md"
+        "meetings/working-groups/discriminated-unions"
       ],
       "top_area_labels": []
     },
@@ -2365,14 +2323,18 @@
       "top_area_labels": []
     },
     "MadsTorgersen": {
-      "merge_count": 12,
+      "merge_count": 14,
       "top_paths": [
         "meetings/2026/README.md",
         "proposals/generalized-type-inference.md",
         "proposals/inference-for-constructor-calls.md",
+        "proposals/discriminated-unions/data-carrying-enums.md",
+        "proposals/discriminated-unions/discriminated-unions.md",
+        "proposals/discriminated-unions/union-enum-common.md",
         "proposals/inference-for-type-patterns.md",
         "proposals/target-derived-generic-type-inference.md",
-        "proposals/target-typed-generic-type-inference.md"
+        "proposals/target-typed-generic-type-inference.md",
+        "proposals/type-groups.md"
       ],
       "top_area_labels": []
     },
@@ -2389,18 +2351,18 @@
   },
   "dotnet/diagnostics": {
     "hoyosjs": {
-      "merge_count": 27,
+      "merge_count": 22,
       "top_paths": [
         "src/dbi/runtime",
         "src/tests/SOS.TestHarness",
-        "src/SOS/Strike",
         "src/tests/Microsoft.Diagnostics.DebugServices.UnitTests",
         "src/tests/SOS.Tests",
         "eng/common/core-templates",
+        "src/SOS/Strike",
         "src/SOS/SOS.Extensions",
         "src/SOS/SOS.Hosting",
-        "eng/release/DiagnosticsReleaseTool",
-        "eng/Versions.props"
+        "eng/Versions.props",
+        "eng/Version.Details.props"
       ],
       "top_area_labels": []
     },
@@ -2410,18 +2372,18 @@
       "top_area_labels": []
     },
     "max-charlamb": {
-      "merge_count": 140,
+      "merge_count": 149,
       "top_paths": [
         "src/dbi/runtime",
         "src/cdac/runtime",
+        "src/SOS/SOS.Hosting",
         "src/tests/SOS.Tests",
         "src/SOS/Strike",
-        "src/tests/SOS.TestHarness",
-        "src/SOS/SOS.Hosting",
         "src/tests/SOS.UnitTests",
-        "eng/Version.Details.xml",
-        "eng/Version.Details.props",
-        "src/Microsoft.Diagnostics.ExtensionCommands/Host"
+        "src/tests/SOS.TestHarness",
+        "src/SOS/SOS.Extensions",
+        "src/SOS/lldbplugin",
+        "eng/Version.Details.xml"
       ],
       "top_area_labels": []
     },
@@ -2440,7 +2402,7 @@
       "top_area_labels": []
     },
     "rcj1": {
-      "merge_count": 11,
+      "merge_count": 14,
       "top_paths": [
         "src/dbi/runtime",
         "src/cdac/runtime",
@@ -2482,8 +2444,10 @@
   },
   "dotnet/docs": {
     "AaronRobinsonMSFT": {
-      "merge_count": 0,
-      "top_paths": [],
+      "merge_count": 1,
+      "top_paths": [
+        "docs/standard/native-interop"
+      ],
       "top_area_labels": []
     },
     "adamsitnik": {
@@ -2496,19 +2460,8 @@
       "top_area_labels": []
     },
     "adegeo": {
-      "merge_count": 2,
-      "top_paths": [
-        "docs/core/diagnostics",
-        ".github/copilot-instructions.md",
-        ".github/prompts/InstallGuide.UpdateDependencies.prompt.md",
-        ".github/prompts/InstallGuide.UpdateSupportedOS.prompt.md",
-        ".github/prompts/Snippets.Migrate.prompt.md",
-        ".github/prompts/Snippets.Push.prompt.md",
-        ".github/skills/create-snippet-folders",
-        ".github/skills/install-guide-updates",
-        ".github/skills/migrate-code-snippets",
-        ".github/skills/push-code-snippets"
-      ],
+      "merge_count": 0,
+      "top_paths": [],
       "top_area_labels": []
     },
     "alexwolfmsft": {
@@ -2526,18 +2479,18 @@
       "top_area_labels": []
     },
     "BillWagner": {
-      "merge_count": 476,
+      "merge_count": 423,
       "top_paths": [
         "samples/snippets/csharp",
         "docs/core/extensions",
         "docs/csharp/language-reference",
         "docs/core/install",
         "docs/fundamentals/code-analysis",
-        "docs/csharp/fundamentals",
         "docs/core/compatibility",
         "samples/snippets/visualbasic",
-        "docs/ai/quickstarts",
-        "docs/framework/data"
+        "docs/framework/data",
+        "docs/csharp/fundamentals",
+        "docs/ai/quickstarts"
       ],
       "top_area_labels": []
     },
@@ -2547,30 +2500,29 @@
       "top_area_labels": []
     },
     "Evangelink": {
-      "merge_count": 21,
+      "merge_count": 20,
       "top_paths": [
         "docs/core/testing",
-        "docs/core/tools",
         "docs/navigate/devops-testing",
+        "docs/core/tools",
         "docs/architecture/maui",
-        "docs/core/project-sdk",
         "includes/mstest-package-versions.md"
       ],
       "top_area_labels": []
     },
     "gewarren": {
-      "merge_count": 85,
+      "merge_count": 66,
       "top_paths": [
         "samples/snippets/csharp",
         "samples/snippets/visualbasic",
-        "docs/core/extensions",
         "docs/core/testing",
-        "docs/csharp/language-reference",
         "docs/core/additional-tools",
-        "docs/core/diagnostics",
-        "docs/azure/includes",
+        "docs/csharp/language-reference",
+        "docs/core/extensions",
         "docs/csharp/fundamentals",
-        "docs/core/porting"
+        "docs/azure/includes",
+        "docs/core/porting",
+        "docs/core/diagnostics"
       ],
       "top_area_labels": []
     },
@@ -2585,28 +2537,24 @@
       "top_area_labels": []
     },
     "learn-build-service-prod": {
-      "merge_count": 37,
+      "merge_count": 41,
       "top_paths": [
         "docs/core/testing",
-        "docs/core/compatibility",
         "docs/csharp/language-reference",
+        "docs/core/compatibility",
         "docs/core/tools",
         "samples/snippets/csharp",
         "docs/core/extensions",
         "docs/core/whats-new",
         "docs/azure/sdk",
         "docs/csharp/fundamentals",
-        "docs/ai/snippets"
+        "docs/azure/includes"
       ],
       "top_area_labels": []
     },
     "meaghanlewis": {
-      "merge_count": 3,
-      "top_paths": [
-        "docs/core/tools",
-        "docs/core/testing",
-        "docs/standard/assembly"
-      ],
+      "merge_count": 0,
+      "top_paths": [],
       "top_area_labels": []
     },
     "ReubenBond": {
@@ -2642,6 +2590,16 @@
       "top_paths": [
         "docs/framework/release-notes",
         "docs/framework/toc.yml"
+      ],
+      "top_area_labels": []
+    },
+    "tarekgh": {
+      "merge_count": 3,
+      "top_paths": [
+        "docs/fundamentals/code-analysis",
+        "docs/standard/base-types",
+        "docs/standard/datetime",
+        "samples/snippets/visualbasic"
       ],
       "top_area_labels": []
     }
@@ -2688,18 +2646,18 @@
   },
   "dotnet/efcore": {
     "AndriySvyryd": {
-      "merge_count": 369,
+      "merge_count": 373,
       "top_paths": [
-        "eng/harness-evaluation/skills",
         "test/EFCore.SqlServer.FunctionalTests/Query",
+        "eng/harness-evaluation/skills",
         "src/EFCore.Relational/Query",
         "test/EFCore.Relational.Specification.Tests/Query",
-        "src/EFCore.Relational/Metadata",
         "test/EFCore.Sqlite.FunctionalTests/Query",
-        "test/EFCore.Specification.Tests/Query",
+        "src/EFCore.Relational/Metadata",
         "src/EFCore/Metadata",
-        "test/EFCore.Cosmos.FunctionalTests/Query",
-        "src/EFCore/Query"
+        "test/EFCore.SqlServer.FunctionalTests/Scaffolding",
+        "test/EFCore.Specification.Tests/Query",
+        "src/EFCore/ChangeTracking"
       ],
       "top_area_labels": [
         "area-infrastructure",
@@ -2708,7 +2666,7 @@
       ]
     },
     "cincuranet": {
-      "merge_count": 29,
+      "merge_count": 42,
       "top_paths": [
         "test/EFCore.SqlServer.FunctionalTests/Query",
         "test/EFCore.Sqlite.FunctionalTests/Query",
@@ -2716,10 +2674,10 @@
         "test/EFCore.Relational.Specification.Tests/Query",
         "eng/Versions.props",
         "src/EFCore.SqlServer/Query",
-        "src/EFCore/Diagnostics",
+        "src/EFCore/Query",
         "test/EFCore.Cosmos.FunctionalTests/Query",
-        ".agents/skills/query-pipeline",
-        "eng/common/core-templates"
+        "test/Directory.Packages.props",
+        "src/EFCore/Diagnostics"
       ],
       "top_area_labels": [
         "area-infrastructure",
@@ -2740,7 +2698,7 @@
       "top_area_labels": []
     },
     "wtgodbe": {
-      "merge_count": 151,
+      "merge_count": 134,
       "top_paths": [
         "eng/Versions.props",
         "eng/Version.Details.xml",
@@ -2800,7 +2758,7 @@
       ]
     },
     "evgenyfedorov2": {
-      "merge_count": 36,
+      "merge_count": 37,
       "top_paths": [
         "src/Libraries/Microsoft.Extensions.Telemetry",
         "src/Libraries/Microsoft.AspNetCore.Diagnostics.Middleware",
@@ -2854,7 +2812,7 @@
       "top_area_labels": []
     },
     "jozkee": {
-      "merge_count": 13,
+      "merge_count": 16,
       "top_paths": [
         "test/Libraries/Microsoft.Extensions.AI.OpenAI.Tests",
         "src/Libraries/Microsoft.Extensions.AI.OpenAI",
@@ -2891,13 +2849,11 @@
       ]
     },
     "peterwald": {
-      "merge_count": 12,
+      "merge_count": 9,
       "top_paths": [
         "src/Libraries/Microsoft.Extensions.AI.Evaluation.Quality",
         "src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting",
         "test/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting.Tests",
-        "test/Libraries/Microsoft.Extensions.AI.Evaluation.NLP.Tests",
-        "src/Libraries/Microsoft.Extensions.AI.Evaluation.NLP",
         "src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting.Azure",
         "global.json"
       ],
@@ -2937,22 +2893,27 @@
       ]
     },
     "tarekgh": {
-      "merge_count": 0,
-      "top_paths": [],
-      "top_area_labels": []
+      "merge_count": 1,
+      "top_paths": [
+        "src/Libraries/Microsoft.Extensions.AI",
+        "test/Libraries/Microsoft.Extensions.AI.Tests"
+      ],
+      "top_area_labels": [
+        "area-ai"
+      ]
     },
     "wtgodbe": {
-      "merge_count": 6,
+      "merge_count": 3,
       "top_paths": [
         "eng/common/core-templates",
-        ".config/dotnet-tools.json",
-        "eng/Version.Details.xml",
-        "eng/Versions.props",
-        "global.json",
         "src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting",
+        ".config/dotnet-tools.json",
         "eng/common/Get-GitHubAppToken.ps1",
         "eng/common/run-helix-job-monitor.sh",
-        "eng/common/sdl"
+        "eng/common/sdl",
+        "eng/Version.Details.xml",
+        "eng/Versions.props",
+        "global.json"
       ],
       "top_area_labels": [
         "area-infrastructure"
@@ -2971,18 +2932,18 @@
       "top_area_labels": []
     },
     "krwq": {
-      "merge_count": 14,
+      "merge_count": 18,
       "top_paths": [
-        "src/Native/LdaNative",
         "src/Microsoft.ML.Tokenizers/Model",
+        "src/Native/LdaNative",
         "src/Microsoft.ML.Tokenizers/Normalizer",
         "docs/samples/Microsoft.ML.Samples",
-        "src/Native/SymSgdNative",
+        "src/Microsoft.ML.AutoML/API",
         "test/Microsoft.ML.Tokenizers.Tests/BertTokenizerTests.cs",
+        "src/Microsoft.ML.Tokenizers/Utils",
+        "src/Native/SymSgdNative",
         "test/Microsoft.ML.Tokenizers.Tests/SentencePieceTests.cs",
-        ".github/dependabot.yml",
-        "Directory.Packages.props",
-        "docs/code/microsoft-ml-tokenizers-migration-guide.md"
+        "test/Microsoft.ML.Tokenizers.Tests/UnigramTests.cs"
       ],
       "top_area_labels": []
     },
@@ -2992,7 +2953,7 @@
       "top_area_labels": []
     },
     "matouskozak": {
-      "merge_count": 71,
+      "merge_count": 70,
       "top_paths": [
         "eng/common/core-templates",
         "eng/Versions.props",
@@ -3003,7 +2964,7 @@
         "src/Microsoft.ML.GenAI.Core/Module",
         "src/Microsoft.ML.GenAI.Phi/Module",
         "src/Microsoft.ML.GenAI.Phi/Phi3",
-        "test/Microsoft.ML.SearchSpace.Tests/ApprovalTests"
+        "eng/common/native"
       ],
       "top_area_labels": [
         "area-GenAI"
@@ -3071,25 +3032,25 @@
       "top_area_labels": []
     },
     "kubaflo": {
-      "merge_count": 1000,
+      "merge_count": 999,
       "top_paths": [
         "src/Controls/tests",
         "src/Controls/src",
         "src/Core/src",
         "src/Core/tests",
-        "src/Templates/src",
-        "src/SingleProject/Resizetizer",
-        "src/Essentials/src",
+        "src/Graphics/src",
         ".github/workflows/maui-expert-autopilot.lock.yml",
         ".github/workflows/maui-expert-autopilot.md",
-        "src/TestUtils/src"
+        "src/Essentials/src",
+        "src/TestUtils/src",
+        ".github/docs/maui-expert-autopilot.md"
       ],
       "top_area_labels": [
         "area-controls-collectionview",
         "area-controls-shell",
-        "area-infrastructure",
+        "area-essentials",
         "area-testing",
-        "area-gestures"
+        "area-animation"
       ]
     },
     "mattleibow": {
@@ -3125,50 +3086,50 @@
   },
   "dotnet/msbuild": {
     "AlesProkop": {
-      "merge_count": 32,
+      "merge_count": 34,
       "top_paths": [
+        "eng/common/core-templates",
         ".github/mt-build-regression/components",
         "src/Build/BackEnd",
         "src/Build/Logging",
-        "eng/common/core-templates",
         "src/Build.UnitTests/BackEnd",
-        "src/Build/Evaluation",
         ".vsts-dotnet.yml",
-        ".github/mt-build-regression/workflows",
         "eng/common/cross",
-        "eng/Versions.props"
+        "eng/Version.Details.props",
+        "eng/Version.Details.xml",
+        "src/Build/Evaluation"
       ],
       "top_area_labels": []
     },
     "AR-May": {
-      "merge_count": 31,
+      "merge_count": 21,
       "top_paths": [
         "src/Build/Resources",
-        "eng/Versions.props",
         "src/Tasks/AssemblyDependency",
-        "eng/common/core-templates",
-        "eng/Version.Details.xml",
-        "global.json",
-        "eng/Version.Details.props",
+        "eng/Versions.props",
         "src/Tasks.UnitTests/AssemblyDependency",
         "documentation/wiki/ChangeWaves.md",
-        "src/Build.UnitTests/ChangeWaves_Tests.cs"
+        "eng/common/core-templates",
+        "src/Build.UnitTests/ChangeWaves_Tests.cs",
+        "src/Build/Evaluation",
+        "src/Framework/Traits.cs",
+        "azure-pipelines/vs-insertion.yml"
       ],
       "top_area_labels": []
     },
     "baronfel": {
-      "merge_count": 13,
+      "merge_count": 10,
       "top_paths": [
         "src/Tasks/Resources",
-        "src/Framework/Resources",
-        "src/Build/Logging",
-        "src/Build.UnitTests/BackEnd",
-        "src/Tasks.UnitTests/AssemblyDependency",
-        "documentation/wiki/ChangeWaves.md",
-        "src/Tasks/AssemblyDependency",
         "src/Tasks/Microsoft.Build.Tasks.csproj",
-        "src/Build/BackEnd",
-        "src/Tasks.UnitTests/TarDirectory_Tests.cs"
+        "src/Build.UnitTests/BackEnd",
+        "src/Tasks.UnitTests/TarDirectory_Tests.cs",
+        "src/Tasks/TarDirectory.cs",
+        "src/Tasks/TarTaskBase.cs",
+        ".github/instructions/framework.instructions.md",
+        ".github/instructions/tasks.instructions.md",
+        "documentation/wiki/ChangeWaves.md",
+        "documentation/wiki/Contributing-Tasks.md"
       ],
       "top_area_labels": []
     },
@@ -3178,18 +3139,18 @@
       "top_area_labels": []
     },
     "DustinCampbell": {
-      "merge_count": 4,
+      "merge_count": 6,
       "top_paths": [
-        "src/Build.UnitTests/Evaluation",
         "src/Build/Evaluation",
+        "src/Build/Resources",
+        "src/Build.UnitTests/Evaluation",
+        "src/Build/BackEnd",
         "src/Build.UnitTests/TestAssets",
+        "src/Framework/Utilities",
+        "src/Tasks/ManifestUtil",
         "src/Build.UnitTests/BackEnd",
         "src/Build.UnitTests/Definition",
-        ".github/instructions/tests.instructions.md",
-        "documentation/wiki/Building-Testing-and-Debugging-on-Full-Framework-MSBuild.md",
-        "eng/BootStrapMsBuild.targets",
-        "README.md",
-        "src/Build.UnitTests/Microsoft.Build.Engine.UnitTests.csproj"
+        "src/Build/Logging"
       ],
       "top_area_labels": []
     },
@@ -3219,18 +3180,18 @@
       "top_area_labels": []
     },
     "JanProvaznik": {
-      "merge_count": 127,
+      "merge_count": 121,
       "top_paths": [
         "src/Build/BackEnd",
         "src/Build/Resources",
-        "src/MSBuild/Resources",
-        "src/Build.UnitTests/BackEnd",
         "src/Framework/Resources",
         "eng/common/core-templates",
         "src/Build/Evaluation",
-        "src/Framework/BackEnd",
+        "src/MSBuild/Resources",
         "eng/Version.Details.xml",
-        "src/Framework/Utilities"
+        "src/Build.UnitTests/BackEnd",
+        "src/Framework/Utilities",
+        "src/Framework/BackEnd"
       ],
       "top_area_labels": []
     },
@@ -3265,7 +3226,7 @@
       "top_area_labels": []
     },
     "OvesN": {
-      "merge_count": 40,
+      "merge_count": 41,
       "top_paths": [
         "eng/common/core-templates",
         "src/MSBuild/Resources",
@@ -3276,7 +3237,7 @@
         "eng/Versions.props",
         "eng/common/cross",
         "eng/common/sdl",
-        "src/Framework/Utilities"
+        "eng/common/tools.ps1"
       ],
       "top_area_labels": []
     },
@@ -3286,18 +3247,18 @@
       "top_area_labels": []
     },
     "rainersigwald": {
-      "merge_count": 13,
+      "merge_count": 11,
       "top_paths": [
-        "src/Build.UnitTests/BackEnd",
         "src/Framework/Utilities",
         "src/Tasks/AssemblyDependency",
-        "src/Build/BackEnd",
-        "src/Build/Instance",
         "src/Framework.UnitTests/Globbing",
-        "src/Build.UnitTests/TestAssets",
         "src/Build/Evaluation",
-        "src/Shared/UnitTests",
-        ".github/skills/release"
+        "src/Build/Instance",
+        ".github/skills/release",
+        "documentation/release-checklist.md",
+        "documentation/release.md",
+        "documentation/specs/proposed",
+        "documentation/wiki/ChangeWaves.md"
       ],
       "top_area_labels": []
     },
@@ -3317,23 +3278,23 @@
       "top_area_labels": []
     },
     "ViktorHofer": {
-      "merge_count": 15,
+      "merge_count": 17,
       "top_paths": [
         "src/Tasks/Resources",
         "eng/Version.Details.props",
         "eng/Version.Details.xml",
         "global.json",
-        "src/BuildCheck.UnitTests/TestAssets",
         "eng/common/core-templates",
+        "eng/common/cross",
+        "src/BuildCheck.UnitTests/TestAssets",
         ".github/dependabot.yml",
         "eng/Versions.props",
-        "src/Build/BackEnd",
         "src/Tasks.UnitTests/TarDirectory_Tests.cs"
       ],
       "top_area_labels": []
     },
     "VolPlita": {
-      "merge_count": 14,
+      "merge_count": 13,
       "top_paths": [
         "src/Build/Resources",
         "eng/common/core-templates",
@@ -3343,8 +3304,8 @@
         "eng/Version.Details.props",
         "eng/Version.Details.xml",
         "global.json",
-        "src/Build.UnitTests/BackEnd",
-        "eng/common/Get-GitHubAppToken.ps1"
+        "eng/common/Get-GitHubAppToken.ps1",
+        "src/Build.UnitTests/BackEnd"
       ],
       "top_area_labels": []
     },
@@ -3377,7 +3338,7 @@
       "top_area_labels": []
     },
     "DrewScoggins": {
-      "merge_count": 12,
+      "merge_count": 11,
       "top_paths": [
         "src/tools/ScenarioMeasurement",
         "src/scenarios/shared",
@@ -3405,29 +3366,29 @@
       "top_area_labels": []
     },
     "lewing": {
-      "merge_count": 2,
+      "merge_count": 3,
       "top_paths": [
         "src/benchmarks/micro",
         "docs/benchmarking-workflow-dotnet-runtime.md",
+        "scripts/tests/test_wasm_coreclr_r2r.py",
         "eng/pipelines/runtime-wasm-perf-jobs.yml",
         "eng/pipelines/templates",
         "scripts/benchmarks_ci.py",
         "scripts/build_runtime_payload.py",
         "scripts/micro_benchmarks.py",
         "scripts/run_performance_job.py",
-        "scripts/tests/test_wasm_coreclr_r2r.py",
         "src/harness/BenchmarkDotNet.Extensions"
       ],
       "top_area_labels": []
     },
     "LoopedBard3": {
-      "merge_count": 35,
+      "merge_count": 39,
       "top_paths": [
         "src/benchmarks/gc",
         "src/benchmarks/micro",
         "eng/Version.Details.xml",
-        "eng/Versions.props",
         "NuGet.config",
+        "eng/Versions.props",
         "src/harness/BenchmarkDotNet.Extensions",
         "eng/common/core-templates",
         "src/benchmarks/real-world",
@@ -3456,7 +3417,7 @@
       "top_area_labels": []
     },
     "davidwengier": {
-      "merge_count": 58,
+      "merge_count": 48,
       "top_paths": [
         "src/Shared/files",
         "eng/Version.Details.xml",
@@ -3819,18 +3780,18 @@
       "top_area_labels": []
     },
     "akoeplinger": {
-      "merge_count": 5,
+      "merge_count": 4,
       "top_paths": [
         "test/Microsoft.NET.Sdk.BlazorWebAssembly.Tests/StaticWebAssetsBaselines",
         "src/StaticWebAssetsSdk/Targets",
         ".github/agents/static-web-assets-agent.agent.md",
         "github-merge-flow.jsonc",
         "src/StaticWebAssetsSdk/AGENTS.md",
-        "test/dotnet.Tests/CommandTests",
         "test/Microsoft.NET.Sdk.BlazorWebAssembly.AoT.Tests/Microsoft.NET.Sdk.BlazorWebAssembly.AoT.Tests.csproj",
         "test/Microsoft.NET.Sdk.BlazorWebAssembly.AoT.Tests/WasmAoTPublishIntegrationTest.cs",
         "test/Microsoft.NET.Sdk.BlazorWebAssembly.Tests/Microsoft.NET.Sdk.BlazorWebAssembly.Tests.csproj",
-        "test/Microsoft.NET.Sdk.BlazorWebAssembly.Tests/WasmPublishIntegrationTest.cs"
+        "test/Microsoft.NET.Sdk.BlazorWebAssembly.Tests/WasmPublishIntegrationTest.cs",
+        "test/Microsoft.NET.Sdk.BlazorWebAssembly.Tests/WasmPwaManifestTests.cs"
       ],
       "top_area_labels": []
     },
@@ -3850,7 +3811,7 @@
       "top_area_labels": []
     },
     "baronfel": {
-      "merge_count": 39,
+      "merge_count": 44,
       "top_paths": [
         "src/Cli/dotnet",
         "src/Cli/Microsoft.TemplateEngine.Cli",
@@ -3861,14 +3822,14 @@
         "src/Cli/dotnet-aot",
         "test/dotnet.Tests/CommandTests",
         "test/TestAssets/TestProjects",
-        "src/Cli/AGENTS.md"
+        "src/Installer/dotnetup.Library"
       ],
       "top_area_labels": [
+        "Area-CLI",
         "Area-dotnet AOT",
         "Area-Telemetry",
-        "Area-Tools",
-        "Area-CLI",
-        "Area-Common templates"
+        "Area-Common templates",
+        "Area-Containers"
       ]
     },
     "davidwengier": {
@@ -3889,7 +3850,7 @@
       "top_area_labels": []
     },
     "dsplaisted": {
-      "merge_count": 9,
+      "merge_count": 10,
       "top_paths": [
         "src/Installer/dotnetup.Library",
         "src/Cli/dotnet",
@@ -3903,7 +3864,8 @@
         ".github/memory/FILE_MAP.md"
       ],
       "top_area_labels": [
-        "Area-CLI"
+        "Area-CLI",
+        "Area-Containers"
       ]
     },
     "dtivel": {
@@ -3919,18 +3881,18 @@
       ]
     },
     "Evangelink": {
-      "merge_count": 86,
+      "merge_count": 104,
       "top_paths": [
         "src/Cli/dotnet",
-        "template_feed/Microsoft.DotNet.Common.ProjectTemplates.11.0/content",
         "test/dotnet.Tests/CommandTests",
         "src/Microsoft.CodeAnalysis.NetAnalyzers/tests",
-        "src/Cli/Microsoft.DotNet.Cli.Definitions",
+        "template_feed/Microsoft.DotNet.Common.ProjectTemplates.11.0/content",
         "src/Cli/Microsoft.TemplateEngine.Cli",
+        "src/Cli/Microsoft.DotNet.Cli.Definitions",
         "src/Microsoft.CodeAnalysis.NetAnalyzers/src",
         "test/TestAssets/TestProjects",
         "src/Cli/AGENTS.md",
-        "eng/Version.Details.props"
+        "eng/vendored-files.json"
       ],
       "top_area_labels": [
         "Area-dotnet test (MTP)",
@@ -3956,33 +3918,27 @@
       "top_area_labels": []
     },
     "jasonmalinowski": {
-      "merge_count": 6,
+      "merge_count": 4,
       "top_paths": [
-        "src/Layout/redist",
         "test/dotnet-format.UnitTests/Analyzers",
         "src/Dotnet.Format/dotnet-format",
-        "Directory.Packages.props",
-        "eng/Version.Details.props",
-        "eng/Version.Details.xml",
-        "src/Tasks/Microsoft.NET.Build.Tasks",
-        "test/Microsoft.NET.Build.Tests/GivenThatWeWantToUseProjectData.cs",
         "src/BuiltInTools/dotnet-format"
       ],
       "top_area_labels": []
     },
     "javiercn": {
-      "merge_count": 4,
+      "merge_count": 1,
       "top_paths": [
         "test/Microsoft.NET.Sdk.StaticWebAssets.Tests/StaticWebAssetsBaselines",
-        "src/Dotnet.Watch/Watch",
-        "src/Dotnet.Watch/HotReloadClient",
-        "src/Dotnet.Watch/Web.Middleware",
-        "test/Microsoft.NET.Sdk.BlazorWebAssembly.Tests/StaticWebAssetsBaselines",
-        "src/StaticWebAssetsSdk/Targets",
-        "src/StaticWebAssetsSdk/Tasks",
         "test/Microsoft.NET.Sdk.StaticWebAssets.Tests/StaticWebAssets",
-        "src/Dotnet.Watch/dotnet-watch",
-        "src/Dotnet.Watch/HotReloadAgent.WebAssembly.Browser"
+        "src/StaticWebAssetsSdk/Tasks",
+        "src/StaticWebAssetsSdk/Targets",
+        ".github/memory/ARCHITECTURE.md",
+        "src/StaticWebAssetsSdk/AGENTS.md",
+        "src/StaticWebAssetsSdk/Architecture.md",
+        "src/WebSdk/Web",
+        "test/Microsoft.NET.Sdk.BlazorWebAssembly.Tests/StaticWebAssetsBaselines",
+        "test/Microsoft.NET.Sdk.StaticWebAssets.Tests/HotReloadBrowserToolsIntegrationTest.cs"
       ],
       "top_area_labels": []
     },
@@ -4013,7 +3969,7 @@
       ]
     },
     "jjonescz": {
-      "merge_count": 11,
+      "merge_count": 9,
       "top_paths": [
         "src/Cli/Microsoft.DotNet.FileBasedPrograms",
         "test/dotnet.Tests/CommandTests",
@@ -4057,52 +4013,52 @@
       "top_area_labels": []
     },
     "joeloff": {
-      "merge_count": 21,
+      "merge_count": 17,
       "top_paths": [
         "src/Cli/dotnet",
         "src/Resolvers/Microsoft.NET.Sdk.WorkloadManifestReader",
         "eng/Version.Details.xml",
-        "NuGet.config",
         "eng/Versions.props",
-        "eng/common/core-templates",
-        "global.json",
+        "NuGet.config",
         "src/Resolvers/Microsoft.DotNet.MSBuildSdkResolver",
-        "src/BuiltInTools/dotnet-watch",
-        "src/BuiltInTools/HotReloadClient"
+        "src/Tests/dotnet.Tests",
+        "src/Common/PathComponentUtilities.cs",
+        "src/Dotnet.Watch/HotReloadClient",
+        "src/Microsoft.DotNet.TemplateLocator/Microsoft.DotNet.TemplateLocator.csproj"
       ],
       "top_area_labels": []
     },
     "JoeRobich": {
-      "merge_count": 6,
+      "merge_count": 18,
       "top_paths": [
         "src/Cli/Microsoft.TemplateEngine.Cli",
+        "src/Cli/dotnet",
         "src/Cli/Microsoft.DotNet.FileBasedPrograms",
         "src/Cli/Microsoft.DotNet.Cli.Definitions",
         "src/Cli/Microsoft.DotNet.Cli.Utils",
-        "src/Cli/dotnet",
-        "src/Cli/dotnet-aot",
-        "documentation/manpages/tool",
-        "src/StaticWebAssetsSdk/Targets",
+        "eng/common/core-templates",
+        "test/dotnet.Tests/CommandTests",
+        "src/Microsoft.CodeAnalysis.NetAnalyzers/tests",
         ".config/dotnet-tools.json",
-        ".gitattributes"
+        "documentation/manpages/sdk"
       ],
       "top_area_labels": [
         "Area-Infrastructure"
       ]
     },
     "jonathanpeppers": {
-      "merge_count": 7,
+      "merge_count": 8,
       "top_paths": [
         "src/Cli/dotnet",
         "src/Cli/Microsoft.DotNet.Cli.Utils",
         "src/Dotnet.Watch/Watch",
         "test/dotnet.Tests/CommandTests",
+        "src/Dotnet.Watch/HotReloadClient",
         "src/Tasks/Microsoft.NET.Build.Tasks",
         "test/dotnet-watch.Tests/HotReload",
-        "test/TestAssets/TestProjects",
-        "documentation/specs/dotnet-run-for-maui.md",
-        "src/Cli/Microsoft.DotNet.Cli.CoreUtils",
-        "src/Dotnet.Watch/AGENTS.md"
+        "src/Dotnet.Watch/dotnet-watch",
+        "src/Dotnet.Watch/HotReloadAgent",
+        "test/TestAssets/TestProjects"
       ],
       "top_area_labels": []
     },
@@ -4112,24 +4068,14 @@
       "top_area_labels": []
     },
     "krwq": {
-      "merge_count": 1,
-      "top_paths": [
-        "src/Microsoft.CodeAnalysis.NetAnalyzers/src"
-      ],
-      "top_area_labels": [
-        "Area-Microsoft.CodeAnalysis.NetAnalyzers"
-      ]
+      "merge_count": 0,
+      "top_paths": [],
+      "top_area_labels": []
     },
     "lbussell": {
-      "merge_count": 1,
-      "top_paths": [
-        "src/Containers/Microsoft.NET.Build.Containers",
-        "test/Microsoft.NET.Build.Containers.UnitTests/DigestUtilsTests.cs",
-        "test/Microsoft.NET.Build.Containers.UnitTests/RegistryTests.cs"
-      ],
-      "top_area_labels": [
-        "Area-Containers"
-      ]
+      "merge_count": 0,
+      "top_paths": [],
+      "top_area_labels": []
     },
     "lewing": {
       "merge_count": 3,
@@ -4164,21 +4110,22 @@
       ]
     },
     "marcpopMSFT": {
-      "merge_count": 84,
+      "merge_count": 91,
       "top_paths": [
         "src/Cli/dotnet",
         "template_feed/Microsoft.DotNet.Common.ProjectTemplates.12.0/content",
-        "src/Cli/Microsoft.DotNet.Cli.Definitions",
         "template_feed/Microsoft.DotNet.Common.ItemTemplates/content",
+        "src/Containers/Microsoft.NET.Build.Containers",
+        "src/Cli/Microsoft.DotNet.Cli.Definitions",
         "src/TemplateEngine/Microsoft.TemplateEngine.Edge",
         "eng/Versions.props",
         "test/dotnet.Tests/CommandTests",
         "eng/Version.Details.xml",
-        "src/Cli/Microsoft.DotNet.FileBasedPrograms",
-        "src/Cli/Microsoft.TemplateEngine.Cli"
+        "documentation/manpages/sdk"
       ],
       "top_area_labels": [
         "Area-Infrastructure",
+        "Area-CLI",
         "Area-Linux",
         "Area-Workloads"
       ]
@@ -4191,21 +4138,25 @@
       "top_area_labels": []
     },
     "MiYanni": {
-      "merge_count": 21,
+      "merge_count": 31,
       "top_paths": [
         "src/Cli/Microsoft.DotNet.Cli.Definitions",
         "src/Tasks/Common",
         "src/Cli/dotnet",
         "test/dotnet.Tests/CommandTests",
+        "src/Containers/Microsoft.NET.Build.Containers",
+        ".agents/skills/migrate-xunit-to-mstest",
+        "AGENTS.md",
         "src/Tasks/Microsoft.NET.Build.Tasks",
         ".agents/skills/add-net-analyzer",
-        "AGENTS.md",
-        ".agents/skills/add-cli-command",
-        ".agents/skills/author-swa-integration-test",
-        ".agents/skills/dotnet-aot-compat"
+        ".agents/skills/AGENTS.md"
       ],
       "top_area_labels": [
-        "Area-Infrastructure"
+        "Area-CLI",
+        "Area-dotnet AOT",
+        "Area-dotnet new",
+        "Area-Infrastructure",
+        "Area-Templates"
       ]
     },
     "mmitche": {
@@ -4225,13 +4176,13 @@
       "top_area_labels": []
     },
     "mthalman": {
-      "merge_count": 41,
+      "merge_count": 38,
       "top_paths": [
         "documentation/manpages/sdk",
         "src/Cli/dotnet",
-        "src/Containers/Microsoft.NET.Build.Containers",
         "src/Cli/Microsoft.DotNet.Cli.Definitions",
         "documentation/general/dotnetup",
+        "src/Containers/Microsoft.NET.Build.Containers",
         "src/Layout/redist",
         ".github/stale-reference-check/test",
         "src/Cli/Microsoft.DotNet.Cli.InternalMicrosoft",
@@ -4244,20 +4195,22 @@
       ]
     },
     "nagilson": {
-      "merge_count": 75,
+      "merge_count": 73,
       "top_paths": [
         "src/Installer/dotnetup.Library",
         "documentation/general/dotnetup",
         "src/Installer/Microsoft.Dotnet.Installation",
-        "src/Cli/dotnet",
         "documentation/manpages/sdk",
+        "src/Cli/dotnet",
         "src/Cli/Microsoft.DotNet.Cli.Definitions",
         "src/Layout/redist",
         "eng/common/core-templates",
-        "src/Cli/Microsoft.DotNet.Cli.Telemetry",
-        "src/Cli/Microsoft.TemplateEngine.Cli"
+        "src/Cli/Microsoft.TemplateEngine.Cli",
+        "src/Containers/Microsoft.NET.Build.Containers"
       ],
-      "top_area_labels": []
+      "top_area_labels": [
+        "Area-CLI"
+      ]
     },
     "NikolaMilosavljevic": {
       "merge_count": 0,
@@ -4313,7 +4266,7 @@
       "top_area_labels": []
     },
     "tannergooding": {
-      "merge_count": 17,
+      "merge_count": 8,
       "top_paths": [
         "src/Microsoft.CodeAnalysis.NetAnalyzers/src",
         "src/Microsoft.CodeAnalysis.NetAnalyzers/tests",
@@ -4324,7 +4277,7 @@
       ]
     },
     "tmat": {
-      "merge_count": 17,
+      "merge_count": 16,
       "top_paths": [
         "src/Dotnet.Watch/HotReloadClient",
         "src/Dotnet.Watch/Watch",
@@ -4332,8 +4285,8 @@
         "test/Microsoft.DotNet.HotReload.Client.Tests/Web",
         "src/StaticWebAssetsSdk/Targets",
         "test/Microsoft.NET.Sdk.BlazorWebAssembly.Tests/StaticWebAssetsBaselines",
-        "src/Dotnet.Watch/Web.Middleware",
         "src/Dotnet.Watch/AGENTS.md",
+        "src/Dotnet.Watch/Web.Middleware",
         "src/WasmSdk/Sdk",
         "src/StaticWebAssetsSdk/AGENTS.md"
       ],
@@ -4367,14 +4320,16 @@
       "top_area_labels": []
     },
     "YuliiaKovalova": {
-      "merge_count": 3,
+      "merge_count": 4,
       "top_paths": [
         ".github/workflows/shared",
         ".github/workflows/build-failure-analysis-command.lock.yml",
         ".github/workflows/build-failure-analysis.lock.yml",
         ".github/workflows/build-failure-analysis-command.md",
         ".github/workflows/build-failure-analysis.md",
-        ".github/aw/actions-lock.json"
+        ".github/agents/build-failure-analyst.agent.md",
+        ".github/aw/actions-lock.json",
+        ".github/workflows/check-markdown-links.yml"
       ],
       "top_area_labels": []
     }
@@ -4409,16 +4364,16 @@
       "top_area_labels": []
     },
     "AbhitejJohn": {
-      "merge_count": 63,
+      "merge_count": 65,
       "top_paths": [
         "tests/dotnet-aspnetcore/convert-blazor-server-to-webapp",
         "eng/skill-validator/src",
         "tests/dotnet-msbuild/binlog-failure-analysis",
-        "plugins/dotnet-msbuild/skills",
         "tests/dotnet-aspnetcore/dotnet-webapi",
         "tests/dotnet-msbuild/binlog-generation",
+        "tests/dotnet-experimental/exp-mock-usage-analysis",
         "eng/evaluation/test_token_failover.py",
-        "eng/vally-adapter/InvestigatingResults.md",
+        "plugins/dotnet-msbuild/skills",
         "tests/dotnet-msbuild/build-parallelism",
         "eng/skill-validator/tests"
       ],
@@ -4465,18 +4420,18 @@
       "top_area_labels": []
     },
     "Evangelink": {
-      "merge_count": 49,
+      "merge_count": 50,
       "top_paths": [
         "plugins/dotnet-test/skills",
         "tests/dotnet-test/agent.test-engineer",
         "eng/skill-validator/tests",
+        "tests/dotnet-test-migration/migrate-runsettings-to-testconfig",
         "tests/dotnet-test/agent.code-testing-generator",
         "tests/agentic-workflows/build-failure-analysis",
         "plugins/dotnet-test/agents",
         "eng/skill-validator/src",
-        "tests/dotnet-test/code-testing-agent",
-        "tests/dotnet-test-migration/migrate-xunit-to-mstest",
-        "agentic-workflows/unskip-closed-tests/workflows"
+        "tests/dotnet-test/agent.testability-migration",
+        "tests/dotnet-test/code-testing-agent"
       ],
       "top_area_labels": []
     },
@@ -4512,14 +4467,9 @@
       "top_area_labels": []
     },
     "kotlarmilos": {
-      "merge_count": 1,
-      "top_paths": [
-        "plugins/dotnet-blazor/skills",
-        "tests/dotnet-blazor/use-igniteui-blazor"
-      ],
-      "top_area_labels": [
-        "area-blazor"
-      ]
+      "merge_count": 0,
+      "top_paths": [],
+      "top_area_labels": []
     },
     "leslierichardson95": {
       "merge_count": 0,
@@ -4557,18 +4507,18 @@
       "top_area_labels": []
     },
     "webreidi": {
-      "merge_count": 5,
+      "merge_count": 7,
       "top_paths": [
         "tests/dotnet-winforms/winforms-expert",
         "tests/dotnet/dotnet-breaking-changes",
         "tests/dotnet/csharp-expert",
+        "plugins/dotnet-upgrade/skills",
         "tests/dotnet/csharp-refactoring",
         "plugins/dotnet/skills",
-        ".github/CODEOWNERS",
-        ".github/workflows/evaluation-workflow-tests.yml",
-        "eng/eval-quality/check_eval_quality.py",
-        "eng/eval-quality/README.md",
-        "eng/eval-quality/selftest_eval_quality.py"
+        "plugins/dotnet-msbuild/skills",
+        "eng/skill-validator/src",
+        "plugins/dotnet-maui/skills",
+        ".github/CODEOWNERS"
       ],
       "top_area_labels": []
     },
@@ -4602,18 +4552,18 @@
       "top_area_labels": []
     },
     "dibarbet": {
-      "merge_count": 69,
+      "merge_count": 70,
       "top_paths": [
-        "CHANGELOG.md",
         "package.json",
+        "CHANGELOG.md",
         "test/lsptoolshost/unitTests",
         "src/omnisharp/features",
-        "azure-pipelines/release.yml",
         "src/shared/copilot",
         ".github/workflows/branch-snap.yml",
+        "azure-pipelines/release.yml",
         "package-lock.json",
-        "test/lsptoolshost/integrationTests",
-        "test/omnisharp/omnisharpIntegrationTests"
+        ".github/workflows/backport.yml",
+        "test/lsptoolshost/integrationTests"
       ],
       "top_area_labels": []
     },
@@ -4628,34 +4578,30 @@
       "top_area_labels": []
     },
     "jasonmalinowski": {
-      "merge_count": 5,
+      "merge_count": 4,
       "top_paths": [
-        "package.json",
-        "test/omnisharp/omnisharpUnitTests",
         "package-lock.json",
-        ".vscode/launch.json",
+        "package.json",
         "azure-pipelines.yml",
         "azure-pipelines/publish-roslyn-copilot.yml",
         "CONTRIBUTING.md",
-        "src/omnisharp/omnisharpDownloader.ts",
-        "src/omnisharp/omnisharpManager.ts",
-        "src/omnisharp/omnisharpPackageCreator.ts"
+        "tasks/components/publishRoslynCopilot.ts"
       ],
       "top_area_labels": []
     },
     "JoeRobich": {
-      "merge_count": 26,
+      "merge_count": 20,
       "top_paths": [
         "src/omnisharp/features",
         "package.json",
         "CHANGELOG.md",
         "test/lsptoolshost/integrationTests",
-        ".vscode/launch.json",
         "src/omnisharp/engines",
-        "test/omnisharp/omnisharpUnitTests",
-        "azure-pipelines.yml",
+        ".vscode/launch.json",
         "azure-pipelines/prereqs.yml",
-        "azure-pipelines/publish-roslyn-copilot.yml"
+        "azure-pipelines/publish-roslyn-copilot.yml",
+        "package.nls.json",
+        "src/lsptoolshost/server"
       ],
       "top_area_labels": []
     },
@@ -4665,7 +4611,7 @@
       "top_area_labels": []
     },
     "peterwald": {
-      "merge_count": 2,
+      "merge_count": 1,
       "top_paths": [
         "package.json"
       ],
@@ -4680,7 +4626,7 @@
       "top_area_labels": []
     },
     "tmat": {
-      "merge_count": 4,
+      "merge_count": 6,
       "top_paths": [
         "package.json",
         "CHANGELOG.md",
@@ -4700,47 +4646,31 @@
   },
   "dotnet/winforms": {
     "JeremyKuhne": {
-      "merge_count": 1,
-      "top_paths": [
-        "src/System.Windows.Forms/System",
-        "src/test/unit",
-        "src/System.Private.Windows.Core/src",
-        "src/System.Windows.Forms.Primitives/tests",
-        "src/System.Private.Windows.Core/tests"
-      ],
+      "merge_count": 0,
+      "top_paths": [],
       "top_area_labels": []
     },
     "KlausLoeffelmann": {
-      "merge_count": 5,
+      "merge_count": 2,
       "top_paths": [
-        "src/System.Windows.Forms.Analyzers/src",
-        "src/System.Windows.Forms/System",
         "src/System.Windows.Forms.Analyzers/tests",
-        "src/test/unit",
-        "src/System.Windows.Forms.Analyzers.VisualBasic/tests",
-        "src/System.Windows.Forms.Analyzers.CSharp/tests",
-        "src/System.Windows.Forms.Analyzers.CSharp/src",
-        "src/System.Windows.Forms.Analyzers.VisualBasic/src",
-        "docs/analyzers/WinFormsCSharpAnalyzers.Help.md",
-        "docs/analyzers/WinFormsVisualBasicAnalyzers.Help.md"
+        "src/System.Windows.Forms/System"
       ],
-      "top_area_labels": [
-        "area-Analyzers/CodeFixes"
-      ]
+      "top_area_labels": []
     },
     "LeafShi1": {
-      "merge_count": 35,
+      "merge_count": 27,
       "top_paths": [
         "src/System.Windows.Forms/System",
         "src/test/unit",
-        "src/System.Windows.Forms.Analyzers/src",
         "eng/Version.Details.xml",
         "global.json",
-        "eng/Version.Details.props",
         "NuGet.config",
-        "src/System.Windows.Forms.Analyzers/tests",
+        "eng/Version.Details.props",
+        "eng/Versions.props",
         "eng/common/core-templates",
-        "eng/Versions.props"
+        "src/System.Windows.Forms.Design/tests",
+        "src/System.Windows.Forms/PublicAPI.Unshipped.txt"
       ],
       "top_area_labels": [
         "area-DesignerSupport"
@@ -4757,11 +4687,11 @@
       "top_area_labels": []
     },
     "Shyam-Gupta": {
-      "merge_count": 412,
+      "merge_count": 809,
       "top_paths": [
         "src/test/unit",
-        "src/System.Windows.Forms.Design/tests",
         "src/System.Drawing.Common/tests",
+        "src/System.Windows.Forms.Design/tests",
         "src/System.Windows.Forms/System",
         "global.json",
         "eng/Version.Details.xml",
@@ -4776,7 +4706,7 @@
       ]
     },
     "SimonZhao888": {
-      "merge_count": 15,
+      "merge_count": 14,
       "top_paths": [
         "src/System.Windows.Forms/System",
         "src/test/unit",
@@ -4883,14 +4813,14 @@
       ]
     },
     "subhajitm": {
-      "merge_count": 48,
+      "merge_count": 45,
       "top_paths": [
         "eng/Version.Details.xml",
         "global.json",
         "src/Microsoft.DotNet.Wpf/src",
         "eng/Version.Details.props",
-        "eng/Versions.props",
         "NuGet.config",
+        "eng/Versions.props",
         "eng/common/core-templates",
         "eng/common/templates",
         "eng/common/templates-official",
